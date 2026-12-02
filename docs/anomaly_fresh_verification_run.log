@@ -1,0 +1,12 @@
+Reloaded previous: reserved-VM raw-burst metrics reproduced.
+Reloaded selected: reserved-VM raw-burst metrics reproduced.
+{
+  "model_version": "cloudpilot-20261117T192436443259Z",
+  "forecast_predictions_unchanged": true,
+  "simulator_weights_unchanged": true,
+  "five_bundle_versions_match": true,
+  "fresh_vm_ids_disjoint": true,
+  "fresh_vm_metrics_reproduced": true,
+  "inference_score_sign_verified": true,
+  "real_incident_accuracy": "unverified"
+}

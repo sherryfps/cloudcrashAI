@@ -1,0 +1,1749 @@
+{
+  "model_version": "cloudpilot-20261116T185532652015Z",
+  "split_protocol": "Per entity chronological fractions 0.7/0.15/0.150; labels whose target timestamp leaves a split are purged.",
+  "purged_rows": 55534,
+  "cpu": {
+    "available": true,
+    "feature_columns": [
+      "cpu_now",
+      "cpu_lag_1",
+      "cpu_lag_2",
+      "cpu_lag_3",
+      "cpu_lag_6",
+      "cpu_lag_12",
+      "mem_now",
+      "mem_lag_1",
+      "mem_lag_3",
+      "cpu_roll_mean_6",
+      "cpu_roll_std_6",
+      "cpu_roll_mean_12",
+      "mem_roll_mean_6",
+      "cpu_growth",
+      "disk_read_now",
+      "disk_write_now",
+      "net_rx_now",
+      "net_tx_now",
+      "cpu_cores",
+      "hour_sin",
+      "hour_cos",
+      "dow_sin",
+      "dow_cos"
+    ],
+    "winner": "last_observed",
+    "selection_rule": "lowest validation MAE, including last-observed and rolling-mean baselines",
+    "tree_importance": {
+      "random_forest": {
+        "cpu_now": 0.9523683483818232,
+        "cpu_growth": 0.010317342538529006,
+        "cpu_roll_mean_12": 0.007077830483389811,
+        "net_rx_now": 0.006116923820481291,
+        "net_tx_now": 0.005387023222079338,
+        "disk_write_now": 0.004466441005698551,
+        "cpu_lag_1": 0.00407180679158225,
+        "cpu_roll_std_6": 0.001977562847877258,
+        "cpu_roll_mean_6": 0.001508190584841366,
+        "mem_lag_1": 0.0013524270297000699,
+        "mem_now": 0.000874869166196871,
+        "cpu_lag_6": 0.0006822023054924843,
+        "mem_roll_mean_6": 0.0006658896364928314,
+        "cpu_lag_2": 0.0005839977503749352,
+        "mem_lag_3": 0.0003989505496599485,
+        "cpu_lag_12": 0.00036602907793460785,
+        "cpu_lag_3": 0.00035492479583383124,
+        "cpu_cores": 0.00033021135952710987,
+        "dow_cos": 0.0002698442798495444,
+        "disk_read_now": 0.0002509762179410864,
+        "hour_sin": 0.00025033538460216166,
+        "dow_sin": 0.0001993479013023419,
+        "hour_cos": 0.0001285248687901147
+      },
+      "xgboost": {
+        "cpu_now": 0.6145941019058228,
+        "cpu_roll_mean_6": 0.2855966091156006,
+        "cpu_growth": 0.026575947180390358,
+        "cpu_lag_1": 0.013679279014468193,
+        "cpu_roll_mean_12": 0.009941407479345798,
+        "net_rx_now": 0.0074346596375107765,
+        "net_tx_now": 0.006641349755227566,
+        "cpu_cores": 0.004864875692874193,
+        "disk_write_now": 0.004377446603029966,
+        "cpu_lag_2": 0.003826968604698777,
+        "cpu_roll_std_6": 0.003374813823029399,
+        "mem_lag_1": 0.002176897367462516,
+        "cpu_lag_3": 0.0020200626458972692,
+        "dow_cos": 0.0019720587879419327,
+        "mem_now": 0.0019314467208459973,
+        "disk_read_now": 0.001872758031822741,
+        "dow_sin": 0.0016964967362582684,
+        "mem_roll_mean_6": 0.0016062879003584385,
+        "mem_lag_3": 0.0014957886887714267,
+        "cpu_lag_6": 0.0013559084618464112,
+        "cpu_lag_12": 0.0012121280888095498,
+        "hour_cos": 0.000922231120057404,
+        "hour_sin": 0.0008304545190185308
+      }
+    },
+    "candidates": {
+      "last_observed": {
+        "validation": {
+          "mae": 0.6872500034570653,
+          "rmse": 4.278790604161563,
+          "r2": 0.9602291766477005
+        },
+        "test": {
+          "mae": 0.7019182594627901,
+          "rmse": 4.351245527361774,
+          "r2": 0.9386872238338052
+        },
+        "holdout_vms": {
+          "mae": 0.18609241117898673,
+          "rmse": 0.49367525935706236,
+          "r2": 0.9326712730710032
+        }
+      },
+      "rolling_mean_6": {
+        "validation": {
+          "mae": 1.269460476733229,
+          "rmse": 6.95275591622831,
+          "r2": 0.894988591971865
+        },
+        "test": {
+          "mae": 1.189484802439977,
+          "rmse": 6.636152278768778,
+          "r2": 0.8573878630884546
+        },
+        "holdout_vms": {
+          "mae": 0.14485717982653962,
+          "rmse": 0.5062715847133961,
+          "r2": 0.929191599852956
+        }
+      },
+      "random_forest": {
+        "validation": {
+          "mae": 0.9322048610730616,
+          "rmse": 4.5270538034874965,
+          "r2": 0.9554801361789353
+        },
+        "test": {
+          "mae": 1.244355151251174,
+          "rmse": 5.564188644572534,
+          "r2": 0.8997400480067022
+        },
+        "holdout_vms": {
+          "mae": 1.265548007577684,
+          "rmse": 4.835784157006347,
+          "r2": -5.460282252926998
+        }
+      },
+      "xgboost": {
+        "validation": {
+          "mae": 0.7815441385261709,
+          "rmse": 3.479571373961482,
+          "r2": 0.9736988938728277
+        },
+        "test": {
+          "mae": 0.9764225092458136,
+          "rmse": 4.081752245875325,
+          "r2": 0.9460468156769576
+        },
+        "holdout_vms": {
+          "mae": 1.2479117756823872,
+          "rmse": 2.8537424025945954,
+          "r2": -1.2498171000220624
+        }
+      }
+    },
+    "medians": {
+      "cpu_now": 1.4,
+      "cpu_lag_1": 1.3958333333333337,
+      "cpu_lag_2": 1.4,
+      "cpu_lag_3": 1.4,
+      "cpu_lag_6": 1.4,
+      "cpu_lag_12": 1.4,
+      "mem_now": 3.133309682210286,
+      "mem_lag_1": 3.133309682210286,
+      "mem_lag_3": 3.144835952176754,
+      "cpu_roll_mean_6": 1.4270833333333333,
+      "cpu_roll_std_6": 0.09588766575397974,
+      "cpu_roll_mean_12": 1.4388888888888889,
+      "mem_roll_mean_6": 3.2692964965561604,
+      "cpu_growth": 0.0,
+      "disk_read_now": 0.0,
+      "disk_write_now": 5.8,
+      "net_rx_now": 0.0,
+      "net_tx_now": 0.1333333333333333,
+      "cpu_cores": 4.0,
+      "hour_sin": 0.0,
+      "hour_cos": -1.8369701987210297e-16,
+      "dow_sin": 0.0,
+      "dow_cos": -0.22252093395631434
+    },
+    "importance": {},
+    "evaluation_preview": [
+      {
+        "timestamp": 1378518261,
+        "input_timestamp": 1378518261,
+        "target_timestamp": 1378518561,
+        "actual": 0.6833333333333332,
+        "predicted": 0.6666666666666667
+      },
+      {
+        "timestamp": 1378518561,
+        "input_timestamp": 1378518561,
+        "target_timestamp": 1378518861,
+        "actual": 0.6166666666666667,
+        "predicted": 0.6833333333333332
+      },
+      {
+        "timestamp": 1378518861,
+        "input_timestamp": 1378518861,
+        "target_timestamp": 1378519161,
+        "actual": 0.5833333333333334,
+        "predicted": 0.6166666666666667
+      },
+      {
+        "timestamp": 1378519161,
+        "input_timestamp": 1378519161,
+        "target_timestamp": 1378519461,
+        "actual": 0.5666666666666667,
+        "predicted": 0.5833333333333334
+      },
+      {
+        "timestamp": 1378519461,
+        "input_timestamp": 1378519461,
+        "target_timestamp": 1378519761,
+        "actual": 0.6666666666666667,
+        "predicted": 0.5666666666666667
+      },
+      {
+        "timestamp": 1378519761,
+        "input_timestamp": 1378519761,
+        "target_timestamp": 1378520061,
+        "actual": 0.5666666666666667,
+        "predicted": 0.6666666666666667
+      },
+      {
+        "timestamp": 1378523962,
+        "input_timestamp": 1378523962,
+        "target_timestamp": 1378524262,
+        "actual": 0.7166666666666667,
+        "predicted": 0.7
+      },
+      {
+        "timestamp": 1378524262,
+        "input_timestamp": 1378524262,
+        "target_timestamp": 1378524562,
+        "actual": 0.7333333333333333,
+        "predicted": 0.7166666666666667
+      },
+      {
+        "timestamp": 1378524562,
+        "input_timestamp": 1378524562,
+        "target_timestamp": 1378524862,
+        "actual": 0.65,
+        "predicted": 0.7333333333333333
+      },
+      {
+        "timestamp": 1378524862,
+        "input_timestamp": 1378524862,
+        "target_timestamp": 1378525162,
+        "actual": 0.6166666666666667,
+        "predicted": 0.65
+      },
+      {
+        "timestamp": 1378525162,
+        "input_timestamp": 1378525162,
+        "target_timestamp": 1378525462,
+        "actual": 0.6333333333333333,
+        "predicted": 0.6166666666666667
+      },
+      {
+        "timestamp": 1378525462,
+        "input_timestamp": 1378525462,
+        "target_timestamp": 1378525762,
+        "actual": 0.65,
+        "predicted": 0.6333333333333333
+      },
+      {
+        "timestamp": 1378525762,
+        "input_timestamp": 1378525762,
+        "target_timestamp": 1378526062,
+        "actual": 0.7333333333333333,
+        "predicted": 0.65
+      },
+      {
+        "timestamp": 1378526062,
+        "input_timestamp": 1378526062,
+        "target_timestamp": 1378526362,
+        "actual": 0.6,
+        "predicted": 0.7333333333333333
+      },
+      {
+        "timestamp": 1378526362,
+        "input_timestamp": 1378526362,
+        "target_timestamp": 1378526662,
+        "actual": 0.55,
+        "predicted": 0.6
+      },
+      {
+        "timestamp": 1378526662,
+        "input_timestamp": 1378526662,
+        "target_timestamp": 1378526962,
+        "actual": 0.7,
+        "predicted": 0.55
+      },
+      {
+        "timestamp": 1378526962,
+        "input_timestamp": 1378526962,
+        "target_timestamp": 1378527262,
+        "actual": 0.6833333333333332,
+        "predicted": 0.7
+      },
+      {
+        "timestamp": 1378527262,
+        "input_timestamp": 1378527262,
+        "target_timestamp": 1378527562,
+        "actual": 0.5666666666666667,
+        "predicted": 0.6833333333333332
+      },
+      {
+        "timestamp": 1378527562,
+        "input_timestamp": 1378527562,
+        "target_timestamp": 1378527862,
+        "actual": 0.6833333333333332,
+        "predicted": 0.5666666666666667
+      },
+      {
+        "timestamp": 1378527862,
+        "input_timestamp": 1378527862,
+        "target_timestamp": 1378528162,
+        "actual": 0.6333333333333333,
+        "predicted": 0.6833333333333332
+      },
+      {
+        "timestamp": 1378528162,
+        "input_timestamp": 1378528162,
+        "target_timestamp": 1378528462,
+        "actual": 0.5833333333333334,
+        "predicted": 0.6333333333333333
+      },
+      {
+        "timestamp": 1378528462,
+        "input_timestamp": 1378528462,
+        "target_timestamp": 1378528762,
+        "actual": 0.55,
+        "predicted": 0.5833333333333334
+      },
+      {
+        "timestamp": 1378528762,
+        "input_timestamp": 1378528762,
+        "target_timestamp": 1378529062,
+        "actual": 0.6,
+        "predicted": 0.55
+      },
+      {
+        "timestamp": 1378529062,
+        "input_timestamp": 1378529062,
+        "target_timestamp": 1378529362,
+        "actual": 0.6166666666666667,
+        "predicted": 0.6
+      },
+      {
+        "timestamp": 1378529362,
+        "input_timestamp": 1378529362,
+        "target_timestamp": 1378529662,
+        "actual": 0.6833333333333332,
+        "predicted": 0.6166666666666667
+      },
+      {
+        "timestamp": 1378533563,
+        "input_timestamp": 1378533563,
+        "target_timestamp": 1378533863,
+        "actual": 0.5333333333333333,
+        "predicted": 0.5333333333333333
+      },
+      {
+        "timestamp": 1378533863,
+        "input_timestamp": 1378533863,
+        "target_timestamp": 1378534163,
+        "actual": 0.6666666666666667,
+        "predicted": 0.5333333333333333
+      },
+      {
+        "timestamp": 1378534163,
+        "input_timestamp": 1378534163,
+        "target_timestamp": 1378534463,
+        "actual": 0.6166666666666667,
+        "predicted": 0.6666666666666667
+      },
+      {
+        "timestamp": 1378534463,
+        "input_timestamp": 1378534463,
+        "target_timestamp": 1378534763,
+        "actual": 0.6666666666666667,
+        "predicted": 0.6166666666666667
+      },
+      {
+        "timestamp": 1378534763,
+        "input_timestamp": 1378534763,
+        "target_timestamp": 1378535063,
+        "actual": 0.65,
+        "predicted": 0.6666666666666667
+      },
+      {
+        "timestamp": 1378535063,
+        "input_timestamp": 1378535063,
+        "target_timestamp": 1378535363,
+        "actual": 0.7166666666666667,
+        "predicted": 0.65
+      },
+      {
+        "timestamp": 1378535363,
+        "input_timestamp": 1378535363,
+        "target_timestamp": 1378535663,
+        "actual": 0.65,
+        "predicted": 0.7166666666666667
+      },
+      {
+        "timestamp": 1378535663,
+        "input_timestamp": 1378535663,
+        "target_timestamp": 1378535963,
+        "actual": 0.6,
+        "predicted": 0.65
+      },
+      {
+        "timestamp": 1378535963,
+        "input_timestamp": 1378535963,
+        "target_timestamp": 1378536263,
+        "actual": 0.7,
+        "predicted": 0.6
+      },
+      {
+        "timestamp": 1378536263,
+        "input_timestamp": 1378536263,
+        "target_timestamp": 1378536563,
+        "actual": 0.65,
+        "predicted": 0.7
+      },
+      {
+        "timestamp": 1378536563,
+        "input_timestamp": 1378536563,
+        "target_timestamp": 1378536863,
+        "actual": 0.6333333333333333,
+        "predicted": 0.65
+      },
+      {
+        "timestamp": 1378536863,
+        "input_timestamp": 1378536863,
+        "target_timestamp": 1378537163,
+        "actual": 0.5666666666666667,
+        "predicted": 0.6333333333333333
+      },
+      {
+        "timestamp": 1378537163,
+        "input_timestamp": 1378537163,
+        "target_timestamp": 1378537463,
+        "actual": 0.5833333333333334,
+        "predicted": 0.5666666666666667
+      },
+      {
+        "timestamp": 1378537463,
+        "input_timestamp": 1378537463,
+        "target_timestamp": 1378537763,
+        "actual": 0.9833333333333332,
+        "predicted": 0.5833333333333334
+      },
+      {
+        "timestamp": 1378537763,
+        "input_timestamp": 1378537763,
+        "target_timestamp": 1378538063,
+        "actual": 0.9166666666666669,
+        "predicted": 0.9833333333333332
+      },
+      {
+        "timestamp": 1378538063,
+        "input_timestamp": 1378538063,
+        "target_timestamp": 1378538363,
+        "actual": 0.7,
+        "predicted": 0.9166666666666669
+      },
+      {
+        "timestamp": 1378538363,
+        "input_timestamp": 1378538363,
+        "target_timestamp": 1378538663,
+        "actual": 0.6833333333333332,
+        "predicted": 0.7
+      },
+      {
+        "timestamp": 1378538663,
+        "input_timestamp": 1378538663,
+        "target_timestamp": 1378538963,
+        "actual": 0.6666666666666667,
+        "predicted": 0.6833333333333332
+      },
+      {
+        "timestamp": 1378538963,
+        "input_timestamp": 1378538963,
+        "target_timestamp": 1378539263,
+        "actual": 0.5666666666666667,
+        "predicted": 0.6666666666666667
+      },
+      {
+        "timestamp": 1378539263,
+        "input_timestamp": 1378539263,
+        "target_timestamp": 1378539563,
+        "actual": 0.5833333333333334,
+        "predicted": 0.5666666666666667
+      },
+      {
+        "timestamp": 1378539563,
+        "input_timestamp": 1378539563,
+        "target_timestamp": 1378539863,
+        "actual": 0.7166666666666667,
+        "predicted": 0.5833333333333334
+      },
+      {
+        "timestamp": 1378539863,
+        "input_timestamp": 1378539863,
+        "target_timestamp": 1378540163,
+        "actual": 0.7333333333333333,
+        "predicted": 0.7166666666666667
+      },
+      {
+        "timestamp": 1378540163,
+        "input_timestamp": 1378540163,
+        "target_timestamp": 1378540463,
+        "actual": 0.7333333333333333,
+        "predicted": 0.7333333333333333
+      },
+      {
+        "timestamp": 1378540463,
+        "input_timestamp": 1378540463,
+        "target_timestamp": 1378540763,
+        "actual": 0.6666666666666667,
+        "predicted": 0.7333333333333333
+      },
+      {
+        "timestamp": 1378540763,
+        "input_timestamp": 1378540763,
+        "target_timestamp": 1378541063,
+        "actual": 0.6166666666666667,
+        "predicted": 0.6666666666666667
+      },
+      {
+        "timestamp": 1378541063,
+        "input_timestamp": 1378541063,
+        "target_timestamp": 1378541363,
+        "actual": 0.6166666666666667,
+        "predicted": 0.6166666666666667
+      },
+      {
+        "timestamp": 1378541363,
+        "input_timestamp": 1378541363,
+        "target_timestamp": 1378541663,
+        "actual": 0.6,
+        "predicted": 0.6166666666666667
+      },
+      {
+        "timestamp": 1378541663,
+        "input_timestamp": 1378541663,
+        "target_timestamp": 1378541963,
+        "actual": 0.6666666666666667,
+        "predicted": 0.6
+      },
+      {
+        "timestamp": 1378541963,
+        "input_timestamp": 1378541963,
+        "target_timestamp": 1378542263,
+        "actual": 0.7,
+        "predicted": 0.6666666666666667
+      },
+      {
+        "timestamp": 1378542263,
+        "input_timestamp": 1378542263,
+        "target_timestamp": 1378542563,
+        "actual": 0.6666666666666667,
+        "predicted": 0.7
+      },
+      {
+        "timestamp": 1378542563,
+        "input_timestamp": 1378542563,
+        "target_timestamp": 1378542863,
+        "actual": 0.6333333333333333,
+        "predicted": 0.6666666666666667
+      },
+      {
+        "timestamp": 1378542863,
+        "input_timestamp": 1378542863,
+        "target_timestamp": 1378543163,
+        "actual": 0.6833333333333332,
+        "predicted": 0.6333333333333333
+      },
+      {
+        "timestamp": 1378543163,
+        "input_timestamp": 1378543163,
+        "target_timestamp": 1378543463,
+        "actual": 0.7,
+        "predicted": 0.6833333333333332
+      },
+      {
+        "timestamp": 1378543463,
+        "input_timestamp": 1378543463,
+        "target_timestamp": 1378543763,
+        "actual": 0.7,
+        "predicted": 0.7
+      },
+      {
+        "timestamp": 1378543763,
+        "input_timestamp": 1378543763,
+        "target_timestamp": 1378544063,
+        "actual": 0.6333333333333333,
+        "predicted": 0.7
+      },
+      {
+        "timestamp": 1378547964,
+        "input_timestamp": 1378547964,
+        "target_timestamp": 1378548264,
+        "actual": 0.65,
+        "predicted": 0.65
+      },
+      {
+        "timestamp": 1378548264,
+        "input_timestamp": 1378548264,
+        "target_timestamp": 1378548564,
+        "actual": 0.6,
+        "predicted": 0.65
+      },
+      {
+        "timestamp": 1378548564,
+        "input_timestamp": 1378548564,
+        "target_timestamp": 1378548864,
+        "actual": 0.7,
+        "predicted": 0.6
+      },
+      {
+        "timestamp": 1378548864,
+        "input_timestamp": 1378548864,
+        "target_timestamp": 1378549164,
+        "actual": 0.7166666666666667,
+        "predicted": 0.7
+      },
+      {
+        "timestamp": 1378549164,
+        "input_timestamp": 1378549164,
+        "target_timestamp": 1378549464,
+        "actual": 0.7,
+        "predicted": 0.7166666666666667
+      },
+      {
+        "timestamp": 1378549464,
+        "input_timestamp": 1378549464,
+        "target_timestamp": 1378549764,
+        "actual": 0.6333333333333333,
+        "predicted": 0.7
+      },
+      {
+        "timestamp": 1378549764,
+        "input_timestamp": 1378549764,
+        "target_timestamp": 1378550064,
+        "actual": 0.6333333333333333,
+        "predicted": 0.6333333333333333
+      },
+      {
+        "timestamp": 1378550064,
+        "input_timestamp": 1378550064,
+        "target_timestamp": 1378550364,
+        "actual": 0.6833333333333332,
+        "predicted": 0.6333333333333333
+      },
+      {
+        "timestamp": 1378550364,
+        "input_timestamp": 1378550364,
+        "target_timestamp": 1378550664,
+        "actual": 0.7166666666666667,
+        "predicted": 0.6833333333333332
+      },
+      {
+        "timestamp": 1378550664,
+        "input_timestamp": 1378550664,
+        "target_timestamp": 1378550964,
+        "actual": 0.7166666666666667,
+        "predicted": 0.7166666666666667
+      },
+      {
+        "timestamp": 1378550964,
+        "input_timestamp": 1378550964,
+        "target_timestamp": 1378551264,
+        "actual": 0.5666666666666667,
+        "predicted": 0.7166666666666667
+      },
+      {
+        "timestamp": 1378551264,
+        "input_timestamp": 1378551264,
+        "target_timestamp": 1378551564,
+        "actual": 0.5666666666666667,
+        "predicted": 0.5666666666666667
+      },
+      {
+        "timestamp": 1378551564,
+        "input_timestamp": 1378551564,
+        "target_timestamp": 1378551864,
+        "actual": 0.6666666666666667,
+        "predicted": 0.5666666666666667
+      },
+      {
+        "timestamp": 1378551864,
+        "input_timestamp": 1378551864,
+        "target_timestamp": 1378552164,
+        "actual": 0.5833333333333334,
+        "predicted": 0.6666666666666667
+      },
+      {
+        "timestamp": 1378552164,
+        "input_timestamp": 1378552164,
+        "target_timestamp": 1378552464,
+        "actual": 0.7,
+        "predicted": 0.5833333333333334
+      },
+      {
+        "timestamp": 1378552464,
+        "input_timestamp": 1378552464,
+        "target_timestamp": 1378552764,
+        "actual": 0.7166666666666667,
+        "predicted": 0.7
+      },
+      {
+        "timestamp": 1378552764,
+        "input_timestamp": 1378552764,
+        "target_timestamp": 1378553064,
+        "actual": 0.7,
+        "predicted": 0.7166666666666667
+      },
+      {
+        "timestamp": 1378553064,
+        "input_timestamp": 1378553064,
+        "target_timestamp": 1378553364,
+        "actual": 0.6,
+        "predicted": 0.7
+      },
+      {
+        "timestamp": 1378553364,
+        "input_timestamp": 1378553364,
+        "target_timestamp": 1378553664,
+        "actual": 0.6333333333333333,
+        "predicted": 0.6
+      },
+      {
+        "timestamp": 1378553664,
+        "input_timestamp": 1378553664,
+        "target_timestamp": 1378553964,
+        "actual": 0.6666666666666667,
+        "predicted": 0.6333333333333333
+      }
+    ],
+    "counts": {
+      "train": 86070,
+      "validation": 16026,
+      "test": 16309,
+      "holdout_vms": 33208
+    }
+  },
+  "memory": {
+    "available": true,
+    "feature_columns": [
+      "cpu_now",
+      "cpu_lag_1",
+      "cpu_lag_2",
+      "cpu_lag_3",
+      "cpu_lag_6",
+      "cpu_lag_12",
+      "mem_now",
+      "mem_lag_1",
+      "mem_lag_3",
+      "cpu_roll_mean_6",
+      "cpu_roll_std_6",
+      "cpu_roll_mean_12",
+      "mem_roll_mean_6",
+      "cpu_growth",
+      "disk_read_now",
+      "disk_write_now",
+      "net_rx_now",
+      "net_tx_now",
+      "cpu_cores",
+      "hour_sin",
+      "hour_cos",
+      "dow_sin",
+      "dow_cos"
+    ],
+    "winner": "random_forest",
+    "selection_rule": "lowest validation MAE, including last-observed and rolling-mean baselines",
+    "tree_importance": {
+      "random_forest": {
+        "mem_now": 0.8586466829647158,
+        "mem_roll_mean_6": 0.04108360568061802,
+        "cpu_growth": 0.019251746369368543,
+        "cpu_now": 0.015452167549811373,
+        "net_rx_now": 0.011463270175682074,
+        "mem_lag_1": 0.008252582295195971,
+        "disk_write_now": 0.006169591880203107,
+        "mem_lag_3": 0.005993969917940159,
+        "cpu_roll_mean_6": 0.005028485407805816,
+        "cpu_lag_1": 0.004111801522993792,
+        "cpu_roll_std_6": 0.0032211701270233126,
+        "net_tx_now": 0.0030640387955840295,
+        "cpu_lag_6": 0.003051213317120358,
+        "cpu_roll_mean_12": 0.0028539938415339887,
+        "cpu_lag_2": 0.0027889795839436634,
+        "cpu_lag_3": 0.0025315892547711993,
+        "disk_read_now": 0.0021760006884042056,
+        "cpu_lag_12": 0.0014650144228234372,
+        "dow_sin": 0.0012580079217818063,
+        "hour_cos": 0.0005983603991419853,
+        "dow_cos": 0.0005594938466711771,
+        "cpu_cores": 0.0004953897556100479,
+        "hour_sin": 0.00048284428125617163
+      },
+      "xgboost": {
+        "mem_now": 0.5927033424377441,
+        "mem_roll_mean_6": 0.17608760297298431,
+        "cpu_growth": 0.022796034812927246,
+        "cpu_now": 0.02097843773663044,
+        "net_rx_now": 0.01716434583067894,
+        "cpu_cores": 0.01514430157840252,
+        "cpu_lag_1": 0.013293894939124584,
+        "cpu_roll_mean_6": 0.012834688648581505,
+        "mem_lag_1": 0.011965038254857063,
+        "disk_write_now": 0.01149603258818388,
+        "cpu_roll_mean_12": 0.011044103652238846,
+        "dow_sin": 0.01085410825908184,
+        "net_tx_now": 0.009905219078063965,
+        "cpu_lag_6": 0.00930588785558939,
+        "cpu_lag_2": 0.009202477522194386,
+        "disk_read_now": 0.008588279597461224,
+        "cpu_lag_3": 0.008473098278045654,
+        "mem_lag_3": 0.008209199644625187,
+        "cpu_roll_std_6": 0.007713919039815664,
+        "dow_cos": 0.007635684683918953,
+        "cpu_lag_12": 0.005543704144656658,
+        "hour_cos": 0.004919392988085747,
+        "hour_sin": 0.004141275305300951
+      }
+    },
+    "candidates": {
+      "last_observed": {
+        "validation": {
+          "mae": 1.5358584941649385,
+          "rmse": 3.2620888207276484,
+          "r2": 0.8562413086604399
+        },
+        "test": {
+          "mae": 1.538998126272462,
+          "rmse": 4.0109065637349826,
+          "r2": 0.8101619999591999
+        },
+        "holdout_vms": {
+          "mae": 5.505003426067516,
+          "rmse": 8.462540074320671,
+          "r2": 0.7245577065399617
+        }
+      },
+      "rolling_mean_6": {
+        "validation": {
+          "mae": 1.684078497283882,
+          "rmse": 4.119967334057917,
+          "r2": 0.7706862522745215
+        },
+        "test": {
+          "mae": 1.6922765689553223,
+          "rmse": 4.9293272473313055,
+          "r2": 0.7132698499895678
+        },
+        "holdout_vms": {
+          "mae": 3.941814255530023,
+          "rmse": 5.713996844632301,
+          "r2": 0.8744232781559841
+        }
+      },
+      "random_forest": {
+        "validation": {
+          "mae": 1.2984368513202997,
+          "rmse": 2.6909753246795,
+          "r2": 0.9021722696646659
+        },
+        "test": {
+          "mae": 1.3679096712062975,
+          "rmse": 3.45283111757741,
+          "r2": 0.8593146958280036
+        },
+        "holdout_vms": {
+          "mae": 7.128946253460652,
+          "rmse": 9.715392710080579,
+          "r2": 0.636963852864368
+        }
+      },
+      "xgboost": {
+        "validation": {
+          "mae": 1.3065785726672112,
+          "rmse": 2.6423561867524854,
+          "r2": 0.9056753361540572
+        },
+        "test": {
+          "mae": 1.3651559260984678,
+          "rmse": 3.344062525687372,
+          "r2": 0.8680386231806118
+        },
+        "holdout_vms": {
+          "mae": 7.615724919364063,
+          "rmse": 10.450326373104039,
+          "r2": 0.5799617335863605
+        }
+      }
+    },
+    "medians": {
+      "cpu_now": 1.4,
+      "cpu_lag_1": 1.4,
+      "cpu_lag_2": 1.4,
+      "cpu_lag_3": 1.4,
+      "cpu_lag_6": 1.4,
+      "cpu_lag_12": 1.4,
+      "mem_now": 3.133309682210286,
+      "mem_lag_1": 3.133309682210286,
+      "mem_lag_3": 3.144835952176754,
+      "cpu_roll_mean_6": 1.4270833333333333,
+      "cpu_roll_std_6": 0.09588766575269396,
+      "cpu_roll_mean_12": 1.4388888888888889,
+      "mem_roll_mean_6": 3.2692967653372946,
+      "cpu_growth": 0.0,
+      "disk_read_now": 0.0,
+      "disk_write_now": 5.8,
+      "net_rx_now": 0.0,
+      "net_tx_now": 0.1333333333333333,
+      "cpu_cores": 4.0,
+      "hour_sin": 0.0,
+      "hour_cos": -1.8369701987210297e-16,
+      "dow_sin": 0.0,
+      "dow_cos": -0.22252093395631434
+    },
+    "importance": {
+      "mem_now": 0.8586466829647158,
+      "mem_roll_mean_6": 0.04108360568061802,
+      "cpu_growth": 0.019251746369368543,
+      "cpu_now": 0.015452167549811373,
+      "net_rx_now": 0.011463270175682074,
+      "mem_lag_1": 0.008252582295195971,
+      "disk_write_now": 0.006169591880203107,
+      "mem_lag_3": 0.005993969917940159,
+      "cpu_roll_mean_6": 0.005028485407805816,
+      "cpu_lag_1": 0.004111801522993792,
+      "cpu_roll_std_6": 0.0032211701270233126,
+      "net_tx_now": 0.0030640387955840295,
+      "cpu_lag_6": 0.003051213317120358,
+      "cpu_roll_mean_12": 0.0028539938415339887,
+      "cpu_lag_2": 0.0027889795839436634,
+      "cpu_lag_3": 0.0025315892547711993,
+      "disk_read_now": 0.0021760006884042056,
+      "cpu_lag_12": 0.0014650144228234372,
+      "dow_sin": 0.0012580079217818063,
+      "hour_cos": 0.0005983603991419853,
+      "dow_cos": 0.0005594938466711771,
+      "cpu_cores": 0.0004953897556100479,
+      "hour_sin": 0.00048284428125617163
+    },
+    "evaluation_preview": [
+      {
+        "timestamp": 1378518261,
+        "input_timestamp": 1378518261,
+        "target_timestamp": 1378518561,
+        "actual": 0.0,
+        "predicted": 0.039849180858507215
+      },
+      {
+        "timestamp": 1378518561,
+        "input_timestamp": 1378518561,
+        "target_timestamp": 1378518861,
+        "actual": 0.0,
+        "predicted": 0.039849180858507215
+      },
+      {
+        "timestamp": 1378518861,
+        "input_timestamp": 1378518861,
+        "target_timestamp": 1378519161,
+        "actual": 0.0,
+        "predicted": 0.039849180858507215
+      },
+      {
+        "timestamp": 1378519161,
+        "input_timestamp": 1378519161,
+        "target_timestamp": 1378519461,
+        "actual": 0.0,
+        "predicted": 0.039849180858507215
+      },
+      {
+        "timestamp": 1378519461,
+        "input_timestamp": 1378519461,
+        "target_timestamp": 1378519761,
+        "actual": 0.33333301544189453,
+        "predicted": 0.039849180858507215
+      },
+      {
+        "timestamp": 1378519761,
+        "input_timestamp": 1378519761,
+        "target_timestamp": 1378520061,
+        "actual": 0.19999980926513672,
+        "predicted": 0.2561997036340587
+      },
+      {
+        "timestamp": 1378523962,
+        "input_timestamp": 1378523962,
+        "target_timestamp": 1378524262,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378524262,
+        "input_timestamp": 1378524262,
+        "target_timestamp": 1378524562,
+        "actual": 0.0,
+        "predicted": 0.04419572608100609
+      },
+      {
+        "timestamp": 1378524562,
+        "input_timestamp": 1378524562,
+        "target_timestamp": 1378524862,
+        "actual": 0.0,
+        "predicted": 0.04419572608100609
+      },
+      {
+        "timestamp": 1378524862,
+        "input_timestamp": 1378524862,
+        "target_timestamp": 1378525162,
+        "actual": 0.0,
+        "predicted": 0.05448393136374687
+      },
+      {
+        "timestamp": 1378525162,
+        "input_timestamp": 1378525162,
+        "target_timestamp": 1378525462,
+        "actual": 0.0,
+        "predicted": 0.04644971836328922
+      },
+      {
+        "timestamp": 1378525462,
+        "input_timestamp": 1378525462,
+        "target_timestamp": 1378525762,
+        "actual": 0.0,
+        "predicted": 0.048395197447921486
+      },
+      {
+        "timestamp": 1378525762,
+        "input_timestamp": 1378525762,
+        "target_timestamp": 1378526062,
+        "actual": 0.0,
+        "predicted": 0.04644971836328922
+      },
+      {
+        "timestamp": 1378526062,
+        "input_timestamp": 1378526062,
+        "target_timestamp": 1378526362,
+        "actual": 0.0,
+        "predicted": 0.04644971836328922
+      },
+      {
+        "timestamp": 1378526362,
+        "input_timestamp": 1378526362,
+        "target_timestamp": 1378526662,
+        "actual": 0.0,
+        "predicted": 0.050325527420411284
+      },
+      {
+        "timestamp": 1378526662,
+        "input_timestamp": 1378526662,
+        "target_timestamp": 1378526962,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378526962,
+        "input_timestamp": 1378526962,
+        "target_timestamp": 1378527262,
+        "actual": 0.0,
+        "predicted": 0.04423679350458588
+      },
+      {
+        "timestamp": 1378527262,
+        "input_timestamp": 1378527262,
+        "target_timestamp": 1378527562,
+        "actual": 0.0,
+        "predicted": 0.04419572608100609
+      },
+      {
+        "timestamp": 1378527562,
+        "input_timestamp": 1378527562,
+        "target_timestamp": 1378527862,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378527862,
+        "input_timestamp": 1378527862,
+        "target_timestamp": 1378528162,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378528162,
+        "input_timestamp": 1378528162,
+        "target_timestamp": 1378528462,
+        "actual": 0.0,
+        "predicted": 0.04519662702267589
+      },
+      {
+        "timestamp": 1378528462,
+        "input_timestamp": 1378528462,
+        "target_timestamp": 1378528762,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378528762,
+        "input_timestamp": 1378528762,
+        "target_timestamp": 1378529062,
+        "actual": 0.0,
+        "predicted": 0.039849180858507215
+      },
+      {
+        "timestamp": 1378529062,
+        "input_timestamp": 1378529062,
+        "target_timestamp": 1378529362,
+        "actual": 0.0,
+        "predicted": 0.039849180858507215
+      },
+      {
+        "timestamp": 1378529362,
+        "input_timestamp": 1378529362,
+        "target_timestamp": 1378529662,
+        "actual": 0.0,
+        "predicted": 0.039849180858507215
+      },
+      {
+        "timestamp": 1378533563,
+        "input_timestamp": 1378533563,
+        "target_timestamp": 1378533863,
+        "actual": 0.0,
+        "predicted": 0.04419572608100609
+      },
+      {
+        "timestamp": 1378533863,
+        "input_timestamp": 1378533863,
+        "target_timestamp": 1378534163,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378534163,
+        "input_timestamp": 1378534163,
+        "target_timestamp": 1378534463,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378534463,
+        "input_timestamp": 1378534463,
+        "target_timestamp": 1378534763,
+        "actual": 0.0,
+        "predicted": 0.039849180858507215
+      },
+      {
+        "timestamp": 1378534763,
+        "input_timestamp": 1378534763,
+        "target_timestamp": 1378535063,
+        "actual": 0.2666664123535156,
+        "predicted": 0.039849180858507215
+      },
+      {
+        "timestamp": 1378535063,
+        "input_timestamp": 1378535063,
+        "target_timestamp": 1378535363,
+        "actual": 0.4666662216186524,
+        "predicted": 0.27338255461348787
+      },
+      {
+        "timestamp": 1378535363,
+        "input_timestamp": 1378535363,
+        "target_timestamp": 1378535663,
+        "actual": 0.19999980926513672,
+        "predicted": 0.2828888565782846
+      },
+      {
+        "timestamp": 1378535663,
+        "input_timestamp": 1378535663,
+        "target_timestamp": 1378535963,
+        "actual": 0.0,
+        "predicted": 0.1648586213163267
+      },
+      {
+        "timestamp": 1378535963,
+        "input_timestamp": 1378535963,
+        "target_timestamp": 1378536263,
+        "actual": 0.0,
+        "predicted": 0.04358570768468485
+      },
+      {
+        "timestamp": 1378536263,
+        "input_timestamp": 1378536263,
+        "target_timestamp": 1378536563,
+        "actual": 0.0,
+        "predicted": 0.04774411162802044
+      },
+      {
+        "timestamp": 1378536563,
+        "input_timestamp": 1378536563,
+        "target_timestamp": 1378536863,
+        "actual": 0.0,
+        "predicted": 0.04964852328907292
+      },
+      {
+        "timestamp": 1378536863,
+        "input_timestamp": 1378536863,
+        "target_timestamp": 1378537163,
+        "actual": 0.0,
+        "predicted": 0.04358570768468485
+      },
+      {
+        "timestamp": 1378537163,
+        "input_timestamp": 1378537163,
+        "target_timestamp": 1378537463,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378537463,
+        "input_timestamp": 1378537463,
+        "target_timestamp": 1378537763,
+        "actual": 0.0666666030883789,
+        "predicted": 0.04119508522731102
+      },
+      {
+        "timestamp": 1378537763,
+        "input_timestamp": 1378537763,
+        "target_timestamp": 1378538063,
+        "actual": 2.066664695739746,
+        "predicted": 0.5917706154073585
+      },
+      {
+        "timestamp": 1378538063,
+        "input_timestamp": 1378538063,
+        "target_timestamp": 1378538363,
+        "actual": 0.0,
+        "predicted": 1.2397239138430427
+      },
+      {
+        "timestamp": 1378538363,
+        "input_timestamp": 1378538363,
+        "target_timestamp": 1378538663,
+        "actual": 0.19999980926513672,
+        "predicted": 0.17573035012647503
+      },
+      {
+        "timestamp": 1378538663,
+        "input_timestamp": 1378538663,
+        "target_timestamp": 1378538963,
+        "actual": 0.4666662216186524,
+        "predicted": 0.22930735163894841
+      },
+      {
+        "timestamp": 1378538963,
+        "input_timestamp": 1378538963,
+        "target_timestamp": 1378539263,
+        "actual": 0.0666666030883789,
+        "predicted": 0.3557671141245715
+      },
+      {
+        "timestamp": 1378539263,
+        "input_timestamp": 1378539263,
+        "target_timestamp": 1378539563,
+        "actual": 0.0,
+        "predicted": 0.15984723151684813
+      },
+      {
+        "timestamp": 1378539563,
+        "input_timestamp": 1378539563,
+        "target_timestamp": 1378539863,
+        "actual": 0.0,
+        "predicted": 0.13612354435952634
+      },
+      {
+        "timestamp": 1378539863,
+        "input_timestamp": 1378539863,
+        "target_timestamp": 1378540163,
+        "actual": 0.0,
+        "predicted": 0.04358570768468485
+      },
+      {
+        "timestamp": 1378540163,
+        "input_timestamp": 1378540163,
+        "target_timestamp": 1378540463,
+        "actual": 0.0,
+        "predicted": 0.04549011934573732
+      },
+      {
+        "timestamp": 1378540463,
+        "input_timestamp": 1378540463,
+        "target_timestamp": 1378540763,
+        "actual": 0.19999980926513672,
+        "predicted": 0.05577832462847811
+      },
+      {
+        "timestamp": 1378540763,
+        "input_timestamp": 1378540763,
+        "target_timestamp": 1378541063,
+        "actual": 0.0,
+        "predicted": 0.18127203759929614
+      },
+      {
+        "timestamp": 1378541063,
+        "input_timestamp": 1378541063,
+        "target_timestamp": 1378541363,
+        "actual": 0.0,
+        "predicted": 0.048395197447921486
+      },
+      {
+        "timestamp": 1378541363,
+        "input_timestamp": 1378541363,
+        "target_timestamp": 1378541663,
+        "actual": 0.0,
+        "predicted": 0.13306015625410733
+      },
+      {
+        "timestamp": 1378541663,
+        "input_timestamp": 1378541663,
+        "target_timestamp": 1378541963,
+        "actual": 0.0,
+        "predicted": 0.22123108953177295
+      },
+      {
+        "timestamp": 1378541963,
+        "input_timestamp": 1378541963,
+        "target_timestamp": 1378542263,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378542263,
+        "input_timestamp": 1378542263,
+        "target_timestamp": 1378542563,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378542563,
+        "input_timestamp": 1378542563,
+        "target_timestamp": 1378542863,
+        "actual": 0.0,
+        "predicted": 0.04419572608100609
+      },
+      {
+        "timestamp": 1378542863,
+        "input_timestamp": 1378542863,
+        "target_timestamp": 1378543163,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378543163,
+        "input_timestamp": 1378543163,
+        "target_timestamp": 1378543463,
+        "actual": 0.33333301544189453,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378543463,
+        "input_timestamp": 1378543463,
+        "target_timestamp": 1378543763,
+        "actual": 0.6666660308837891,
+        "predicted": 0.26499617802397585
+      },
+      {
+        "timestamp": 1378543763,
+        "input_timestamp": 1378543763,
+        "target_timestamp": 1378544063,
+        "actual": 0.0,
+        "predicted": 0.2911404936461574
+      },
+      {
+        "timestamp": 1378547964,
+        "input_timestamp": 1378547964,
+        "target_timestamp": 1378548264,
+        "actual": 0.2666664123535156,
+        "predicted": 0.04358570768468485
+      },
+      {
+        "timestamp": 1378548264,
+        "input_timestamp": 1378548264,
+        "target_timestamp": 1378548564,
+        "actual": 0.19999980926513672,
+        "predicted": 0.26499617802397585
+      },
+      {
+        "timestamp": 1378548564,
+        "input_timestamp": 1378548564,
+        "target_timestamp": 1378548864,
+        "actual": 0.0,
+        "predicted": 0.15647224472681473
+      },
+      {
+        "timestamp": 1378548864,
+        "input_timestamp": 1378548864,
+        "target_timestamp": 1378549164,
+        "actual": 0.0,
+        "predicted": 0.04774411162802044
+      },
+      {
+        "timestamp": 1378549164,
+        "input_timestamp": 1378549164,
+        "target_timestamp": 1378549464,
+        "actual": 0.0,
+        "predicted": 0.051924337166897386
+      },
+      {
+        "timestamp": 1378549464,
+        "input_timestamp": 1378549464,
+        "target_timestamp": 1378549764,
+        "actual": 0.0,
+        "predicted": 0.04964852328907292
+      },
+      {
+        "timestamp": 1378549764,
+        "input_timestamp": 1378549764,
+        "target_timestamp": 1378550064,
+        "actual": 0.0,
+        "predicted": 0.04964852328907292
+      },
+      {
+        "timestamp": 1378550064,
+        "input_timestamp": 1378550064,
+        "target_timestamp": 1378550364,
+        "actual": 0.0,
+        "predicted": 0.04644971836328922
+      },
+      {
+        "timestamp": 1378550364,
+        "input_timestamp": 1378550364,
+        "target_timestamp": 1378550664,
+        "actual": 0.0,
+        "predicted": 0.04644971836328922
+      },
+      {
+        "timestamp": 1378550664,
+        "input_timestamp": 1378550664,
+        "target_timestamp": 1378550964,
+        "actual": 0.0,
+        "predicted": 0.04644971836328922
+      },
+      {
+        "timestamp": 1378550964,
+        "input_timestamp": 1378550964,
+        "target_timestamp": 1378551264,
+        "actual": 0.0,
+        "predicted": 0.048354130024341684
+      },
+      {
+        "timestamp": 1378551264,
+        "input_timestamp": 1378551264,
+        "target_timestamp": 1378551564,
+        "actual": 0.0,
+        "predicted": 0.04419572608100609
+      },
+      {
+        "timestamp": 1378551564,
+        "input_timestamp": 1378551564,
+        "target_timestamp": 1378551864,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378551864,
+        "input_timestamp": 1378551864,
+        "target_timestamp": 1378552164,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378552164,
+        "input_timestamp": 1378552164,
+        "target_timestamp": 1378552464,
+        "actual": 0.0,
+        "predicted": 0.04352290542943393
+      },
+      {
+        "timestamp": 1378552464,
+        "input_timestamp": 1378552464,
+        "target_timestamp": 1378552764,
+        "actual": 0.0,
+        "predicted": 0.04229131441995362
+      },
+      {
+        "timestamp": 1378552764,
+        "input_timestamp": 1378552764,
+        "target_timestamp": 1378553064,
+        "actual": 0.2666664123535156,
+        "predicted": 0.04419572608100609
+      },
+      {
+        "timestamp": 1378553064,
+        "input_timestamp": 1378553064,
+        "target_timestamp": 1378553364,
+        "actual": 0.19999980926513672,
+        "predicted": 0.26499617802397585
+      },
+      {
+        "timestamp": 1378553364,
+        "input_timestamp": 1378553364,
+        "target_timestamp": 1378553664,
+        "actual": 0.0,
+        "predicted": 0.15647224472681473
+      },
+      {
+        "timestamp": 1378553664,
+        "input_timestamp": 1378553664,
+        "target_timestamp": 1378553964,
+        "actual": 0.0,
+        "predicted": 0.04358570768468485
+      }
+    ],
+    "counts": {
+      "train": 86067,
+      "validation": 16025,
+      "test": 16308,
+      "holdout_vms": 33208
+    }
+  },
+  "anomaly": {
+    "available": true,
+    "columns": [
+      "cpu_now",
+      "mem_now",
+      "cpu_growth",
+      "cpu_roll_std_6",
+      "disk_read_now",
+      "disk_write_now",
+      "net_rx_now",
+      "net_tx_now"
+    ],
+    "medians": {
+      "cpu_now": 1.4,
+      "mem_now": 3.133309682210286,
+      "cpu_growth": 0.0,
+      "cpu_roll_std_6": 0.09641730288853603,
+      "disk_read_now": 0.0,
+      "disk_write_now": 5.8,
+      "net_rx_now": 0.0,
+      "net_tx_now": 0.1333333333333333
+    },
+    "train_rows": 121856,
+    "held_out_alert_rate": 0.02970933722026923,
+    "note": "No real anomaly labels exist in the VM trace. Alert rate is the fraction of unmodified held-out rows flagged by Isolation Forest."
+  },
+  "synthetic_anomaly_test": {
+    "protocol": "feature-space spikes injected into held-out VM rows",
+    "limitation": "This is not real incident-detection accuracy.",
+    "injected_fraction": 0.05,
+    "rows": 23326,
+    "precision": 0.10526315789473684,
+    "recall": 0.06689536878216124,
+    "f1": 0.08180388044048244,
+    "false_positive_rate": 0.029918772563176894,
+    "true_positives": 78,
+    "false_positives": 663
+  },
+  "nab_anomaly_test": {
+    "status": "scored",
+    "protocol": "Per series, Isolation Forest is fit on the first 60 percent and scored on the last 40 percent. Only series whose test slice contains a labelled window are included.",
+    "series_count": 18,
+    "macro_precision": 0.28438021221783155,
+    "macro_recall": 0.24877789725259639,
+    "macro_f1": 0.2008713762313053,
+    "series": [
+      {
+        "series": "realAWSCloudwatch/ec2_cpu_utilization_24ae8d.csv",
+        "test_rows": 1612,
+        "positives": 402,
+        "precision": 0.44,
+        "recall": 0.05472636815920398,
+        "f1": 0.09734513274336283,
+        "false_positive_rate": 0.023140495867768594
+      },
+      {
+        "series": "realAWSCloudwatch/ec2_cpu_utilization_53ea38.csv",
+        "test_rows": 1612,
+        "positives": 201,
+        "precision": 0.5476190476190477,
+        "recall": 0.11442786069651742,
+        "f1": 0.18930041152263374,
+        "false_positive_rate": 0.013465627214741318
+      },
+      {
+        "series": "realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv",
+        "test_rows": 1612,
+        "positives": 201,
+        "precision": 0.07741935483870968,
+        "recall": 0.417910447761194,
+        "f1": 0.13063763608087092,
+        "false_positive_rate": 0.7094259390503189
+      },
+      {
+        "series": "realAWSCloudwatch/ec2_cpu_utilization_ac20cd.csv",
+        "test_rows": 1612,
+        "positives": 403,
+        "precision": 0.44685466377440347,
+        "recall": 0.511166253101737,
+        "f1": 0.47685185185185186,
+        "false_positive_rate": 0.2109181141439206
+      },
+      {
+        "series": "realAWSCloudwatch/ec2_cpu_utilization_fe7f93.csv",
+        "test_rows": 1612,
+        "positives": 135,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.016926201760324982
+      },
+      {
+        "series": "realAWSCloudwatch/ec2_disk_write_bytes_1ef3de.csv",
+        "test_rows": 1891,
+        "positives": 33,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.07965554359526372
+      },
+      {
+        "series": "realAWSCloudwatch/ec2_disk_write_bytes_c0d644.csv",
+        "test_rows": 1612,
+        "positives": 135,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.03859174001354096
+      },
+      {
+        "series": "realAWSCloudwatch/ec2_network_in_5abac7.csv",
+        "test_rows": 1891,
+        "positives": 237,
+        "precision": 0.2413793103448276,
+        "recall": 0.11814345991561181,
+        "f1": 0.15864022662889518,
+        "false_positive_rate": 0.053204353083434096
+      },
+      {
+        "series": "realAWSCloudwatch/elb_request_count_8c0756.csv",
+        "test_rows": 1612,
+        "positives": 201,
+        "precision": 0.48148148148148145,
+        "recall": 0.06467661691542288,
+        "f1": 0.11403508771929824,
+        "false_positive_rate": 0.009922041105598866
+      },
+      {
+        "series": "realAWSCloudwatch/grok_asg_anomaly.csv",
+        "test_rows": 1847,
+        "positives": 155,
+        "precision": 0.09269356597600872,
+        "recall": 0.5483870967741935,
+        "f1": 0.15858208955223882,
+        "false_positive_rate": 0.491725768321513
+      },
+      {
+        "series": "realAWSCloudwatch/rds_cpu_utilization_cc0c53.csv",
+        "test_rows": 1612,
+        "positives": 402,
+        "precision": 0.31633714880332986,
+        "recall": 0.7562189054726368,
+        "f1": 0.44607483492296407,
+        "false_positive_rate": 0.5429752066115703
+      },
+      {
+        "series": "realAWSCloudwatch/rds_cpu_utilization_e47b3b.csv",
+        "test_rows": 1612,
+        "positives": 201,
+        "precision": 0.10184287099903007,
+        "recall": 0.5223880597014925,
+        "f1": 0.17045454545454544,
+        "false_positive_rate": 0.6562721474131822
+      },
+      {
+        "series": "realKnownCause/ambient_temperature_system_failure.csv",
+        "test_rows": 2906,
+        "positives": 363,
+        "precision": 0.25118483412322273,
+        "recall": 0.29201101928374656,
+        "f1": 0.2700636942675159,
+        "false_positive_rate": 0.12426268187180496
+      },
+      {
+        "series": "realKnownCause/cpu_utilization_asg_misconfiguration.csv",
+        "test_rows": 7219,
+        "positives": 1499,
+        "precision": 0.5317860746720484,
+        "recall": 0.35156771180787194,
+        "f1": 0.42329317269076305,
+        "false_positive_rate": 0.08111888111888112
+      },
+      {
+        "series": "realKnownCause/ec2_request_latency_system_failure.csv",
+        "test_rows": 1612,
+        "positives": 211,
+        "precision": 0.33783783783783783,
+        "recall": 0.11848341232227488,
+        "f1": 0.17543859649122806,
+        "false_positive_rate": 0.03497501784439686
+      },
+      {
+        "series": "realKnownCause/machine_temperature_system_failure.csv",
+        "test_rows": 9077,
+        "positives": 1134,
+        "precision": 0.8034321372854915,
+        "recall": 0.4541446208112875,
+        "f1": 0.5802816901408451,
+        "false_positive_rate": 0.015863024046330103
+      },
+      {
+        "series": "realKnownCause/nyc_taxi.csv",
+        "test_rows": 4127,
+        "positives": 828,
+        "precision": 0.10687022900763359,
+        "recall": 0.016908212560386472,
+        "f1": 0.029197080291970802,
+        "false_positive_rate": 0.03546529251288269
+      },
+      {
+        "series": "realKnownCause/rogue_agent_key_hold.csv",
+        "test_rows": 752,
+        "positives": 95,
+        "precision": 0.34210526315789475,
+        "recall": 0.1368421052631579,
+        "f1": 0.19548872180451127,
+        "false_positive_rate": 0.0380517503805175
+      }
+    ]
+  },
+  "rows_raw_sample": 341235,
+  "vm_files_total": 1250,
+  "failure_classifier": {
+    "trained": false,
+    "reason": "No trustworthy incident-type label mapping is configured. NAB windows are anomaly intervals, not failure classes."
+  },
+  "simulator_model": {
+    "rows": 1820,
+    "train_rows": 1388,
+    "test_rows": 432,
+    "test_metrics": {
+      "mae": 3.999824095160873,
+      "rmse": 5.00560897920474,
+      "r2": 0.7946372114696532
+    },
+    "label": "simulator_trained",
+    "limitation": "These metrics are on simulator telemetry. They are not VM-trace accuracy and are not evidence of transfer."
+  }
+}

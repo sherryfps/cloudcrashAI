@@ -1,0 +1,36 @@
+
+> cloudpilot-frontend@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.29
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 3.9s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/11) ...
+   Generating static pages (2/11) 
+   Generating static pages (5/11) 
+   Generating static pages (8/11) 
+ ✓ Generating static pages (11/11)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                    4.01 kB         216 kB
+├ ○ /_not-found                            996 B         104 kB
+├ ○ /comparison                          3.35 kB         220 kB
+├ ○ /control                             5.29 kB         230 kB
+├ ○ /incidents                           2.77 kB         105 kB
+├ ○ /models                              4.83 kB         213 kB
+├ ○ /predictions                         3.89 kB         225 kB
+├ ○ /settings                            3.57 kB         115 kB
+└ ○ /topology                            52.2 kB         161 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/255-684a88670348f7aa.js       46.3 kB
+  ├ chunks/4bd1b696-409494caf8c83275.js  54.2 kB
+  └ other shared chunks (total)          2.05 kB
+
+
+○  (Static)  prerendered as static content
+

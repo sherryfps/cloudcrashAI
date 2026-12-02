@@ -1,0 +1,3552 @@
+{
+  "predictor": "simulator_trained_model",
+  "scenarios": {
+    "traffic_spike": {
+      "scenario": "traffic_spike",
+      "seeds": [
+        7,
+        11,
+        21
+      ],
+      "controllers": [
+        "fixed",
+        "threshold",
+        "ai"
+      ],
+      "ticks": 80,
+      "identical_conditions": {
+        "initial_servers": 3,
+        "faults": [],
+        "schedule": "traffic_schedule"
+      },
+      "runs": [
+        {
+          "ticks": 80,
+          "mean_latency_ms": 71.460925,
+          "p95_latency_ms": 125.0,
+          "failed_requests": 892,
+          "successful_requests": 7799,
+          "sla_violation_ticks": 37,
+          "mean_recovery_ticks": 48.666666666666664,
+          "estimated_cost": 960.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 81.2395875,
+          "final_replicas": 3,
+          "resolved_incidents": 3,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 8691,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "traffic_spike",
+          "seed": 7,
+          "actions": []
+        },
+        {
+          "ticks": 80,
+          "mean_latency_ms": 69.1614625,
+          "p95_latency_ms": 125.0,
+          "failed_requests": 741,
+          "successful_requests": 7785,
+          "sla_violation_ticks": 34,
+          "mean_recovery_ticks": 37.5,
+          "estimated_cost": 960.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 81.0937375,
+          "final_replicas": 3,
+          "resolved_incidents": 4,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 8526,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "traffic_spike",
+          "seed": 11,
+          "actions": []
+        },
+        {
+          "ticks": 80,
+          "mean_latency_ms": 70.2760375,
+          "p95_latency_ms": 125.0,
+          "failed_requests": 876,
+          "successful_requests": 7938,
+          "sla_violation_ticks": 35,
+          "mean_recovery_ticks": 52.666666666666664,
+          "estimated_cost": 960.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 82.6875125,
+          "final_replicas": 3,
+          "resolved_incidents": 3,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 8814,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "traffic_spike",
+          "seed": 21,
+          "actions": []
+        },
+        {
+          "ticks": 80,
+          "mean_latency_ms": 26.2953125,
+          "p95_latency_ms": 34.282,
+          "failed_requests": 0,
+          "successful_requests": 8691,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 9.25,
+          "estimated_cost": 1572.0,
+          "scaling_actions": 3,
+          "restart_actions": 0,
+          "mean_cpu": 57.792725,
+          "final_replicas": 6,
+          "resolved_incidents": 4,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 8691,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "traffic_spike",
+          "seed": 7,
+          "actions": [
+            {
+              "tick": 25,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            },
+            {
+              "tick": 29,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            },
+            {
+              "tick": 33,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 80,
+          "mean_latency_ms": 25.03125,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 8526,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 4.222222222222222,
+          "estimated_cost": 1588.0,
+          "scaling_actions": 3,
+          "restart_actions": 0,
+          "mean_cpu": 55.67915000000001,
+          "final_replicas": 6,
+          "resolved_incidents": 9,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 8526,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "traffic_spike",
+          "seed": 11,
+          "actions": [
+            {
+              "tick": 22,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            },
+            {
+              "tick": 26,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            },
+            {
+              "tick": 35,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 80,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 8814,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.625,
+          "estimated_cost": 1792.0,
+          "scaling_actions": 4,
+          "restart_actions": 0,
+          "mean_cpu": 52.7050375,
+          "final_replicas": 7,
+          "resolved_incidents": 8,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 8814,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "traffic_spike",
+          "seed": 21,
+          "actions": [
+            {
+              "tick": 21,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            },
+            {
+              "tick": 25,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            },
+            {
+              "tick": 31,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            },
+            {
+              "tick": 35,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 80,
+          "mean_latency_ms": 25.00665,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 8691,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 6.111111111111111,
+          "estimated_cost": 1404.0,
+          "scaling_actions": 8,
+          "restart_actions": 0,
+          "mean_cpu": 61.034875,
+          "final_replicas": 3,
+          "resolved_incidents": 9,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 8691,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "traffic_spike",
+          "seed": 7,
+          "actions": [
+            {
+              "tick": 21,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 25,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 29,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 40,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 44,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 58,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 64,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 68,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 80,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 8526,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 1.0,
+          "estimated_cost": 1424.0,
+          "scaling_actions": 6,
+          "restart_actions": 0,
+          "mean_cpu": 58.8541375,
+          "final_replicas": 3,
+          "resolved_incidents": 3,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 8526,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "traffic_spike",
+          "seed": 11,
+          "actions": [
+            {
+              "tick": 20,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 26,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 30,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 58,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 65,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 69,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 80,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 8814,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.222222222222222,
+          "estimated_cost": 1476.0,
+          "scaling_actions": 8,
+          "restart_actions": 0,
+          "mean_cpu": 59.5220125,
+          "final_replicas": 3,
+          "resolved_incidents": 9,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 8814,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "traffic_spike",
+          "seed": 21,
+          "actions": [
+            {
+              "tick": 20,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 24,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 31,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 35,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 47,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 60,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 64,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 68,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "fixed": {
+          "mean_latency_ms": {
+            "mean": 70.299475,
+            "stdev": 0.9388979122820027,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 125.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 836.3333333333334,
+            "stdev": 67.72657446592798,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 35.333333333333336,
+            "stdev": 1.247219128924647,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": 46.27777777777778,
+            "stdev": 6.418049394067589,
+            "n": 3
+          },
+          "estimated_cost": {
+            "mean": 960.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 81.6736125,
+            "stdev": 0.7194039028366913,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "threshold": {
+          "mean_latency_ms": {
+            "mean": 25.4421875,
+            "stdev": 0.6033853604697147,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 28.093999999999998,
+            "stdev": 4.375576761982354,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": 6.3657407407407405,
+            "stdev": 2.118357851327905,
+            "n": 3
+          },
+          "estimated_cost": {
+            "mean": 1650.6666666666667,
+            "stdev": 100.15099711047425,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 3.3333333333333335,
+            "stdev": 0.4714045207910317,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 55.39230416666667,
+            "stdev": 2.086919807353982,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 6.333333333333333,
+            "stdev": 0.4714045207910317,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "ai": {
+          "mean_latency_ms": {
+            "mean": 25.002216666666666,
+            "stdev": 0.003134840063260591,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": 4.111111111111111,
+            "stdev": 2.229617324932209,
+            "n": 3
+          },
+          "estimated_cost": {
+            "mean": 1434.6666666666667,
+            "stdev": 30.34615113797611,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 7.333333333333333,
+            "stdev": 0.9428090415820634,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 59.803675,
+            "stdev": 0.9122880882361114,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        }
+      },
+      "note": "Each controller sees only telemetry and, for AI, a forecast from past ticks. The future schedule is not passed to the controller."
+    },
+    "cpu_overload": {
+      "scenario": "cpu_overload",
+      "seeds": [
+        7,
+        11,
+        21
+      ],
+      "controllers": [
+        "fixed",
+        "threshold",
+        "ai"
+      ],
+      "ticks": 50,
+      "identical_conditions": {
+        "initial_servers": 3,
+        "faults": [
+          {
+            "at": 8,
+            "kind": "cpu_spike",
+            "server_id": "app-1",
+            "duration": 18,
+            "magnitude": 55
+          }
+        ],
+        "schedule": null
+      },
+      "runs": [
+        {
+          "ticks": 50,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2726,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 6.5,
+          "estimated_cost": 600.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 52.03324,
+          "final_replicas": 3,
+          "resolved_incidents": 2,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2726,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "cpu_overload",
+          "seed": 7,
+          "actions": []
+        },
+        {
+          "ticks": 50,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2632,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.5,
+          "estimated_cost": 600.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 50.466660000000005,
+          "final_replicas": 3,
+          "resolved_incidents": 2,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2632,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "cpu_overload",
+          "seed": 11,
+          "actions": []
+        },
+        {
+          "ticks": 50,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2801,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 16.0,
+          "estimated_cost": 600.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 53.28332,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2801,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "cpu_overload",
+          "seed": 21,
+          "actions": []
+        },
+        {
+          "ticks": 50,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2726,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 4.0,
+          "estimated_cost": 760.0,
+          "scaling_actions": 1,
+          "restart_actions": 0,
+          "mean_cpu": 42.17498,
+          "final_replicas": 4,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2726,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "cpu_overload",
+          "seed": 7,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 50,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2632,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 4.0,
+          "estimated_cost": 760.0,
+          "scaling_actions": 1,
+          "restart_actions": 0,
+          "mean_cpu": 40.966660000000005,
+          "final_replicas": 4,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2632,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "cpu_overload",
+          "seed": 11,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 50,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2801,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 2.0,
+          "estimated_cost": 876.0,
+          "scaling_actions": 2,
+          "restart_actions": 0,
+          "mean_cpu": 39.46166,
+          "final_replicas": 5,
+          "resolved_incidents": 2,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2801,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "cpu_overload",
+          "seed": 21,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            },
+            {
+              "tick": 21,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 50,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2726,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 3.5,
+          "estimated_cost": 640.0,
+          "scaling_actions": 4,
+          "restart_actions": 0,
+          "mean_cpu": 50.0999,
+          "final_replicas": 3,
+          "resolved_incidents": 2,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2726,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "cpu_overload",
+          "seed": 7,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 16,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 20,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 24,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 50,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2632,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 3.0,
+          "estimated_cost": 644.0,
+          "scaling_actions": 4,
+          "restart_actions": 0,
+          "mean_cpu": 48.32916,
+          "final_replicas": 3,
+          "resolved_incidents": 2,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2632,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "cpu_overload",
+          "seed": 11,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 13,
+              "action": "REROUTE_TRAFFIC",
+              "outcome": "draining",
+              "used_ml": true
+            },
+            {
+              "tick": 17,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 22,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 26,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 50,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2801,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 2.6666666666666665,
+          "estimated_cost": 624.0,
+          "scaling_actions": 2,
+          "restart_actions": 0,
+          "mean_cpu": 51.90832,
+          "final_replicas": 3,
+          "resolved_incidents": 3,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2801,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "cpu_overload",
+          "seed": 21,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "REROUTE_TRAFFIC",
+              "outcome": "draining",
+              "used_ml": true
+            },
+            {
+              "tick": 16,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 22,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "fixed": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": 9.333333333333334,
+            "stdev": 4.73168985552613,
+            "n": 3
+          },
+          "estimated_cost": {
+            "mean": 600.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 51.92774,
+            "stdev": 1.15231392609248,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "threshold": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": 3.3333333333333335,
+            "stdev": 0.9428090415820634,
+            "n": 3
+          },
+          "estimated_cost": {
+            "mean": 798.6666666666666,
+            "stdev": 54.68292441175968,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 1.3333333333333333,
+            "stdev": 0.4714045207910317,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 40.86776666666667,
+            "stdev": 1.1099132921489343,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 4.333333333333333,
+            "stdev": 0.4714045207910317,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "ai": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": 3.0555555555555554,
+            "stdev": 0.34246744460938766,
+            "n": 3
+          },
+          "estimated_cost": {
+            "mean": 636.0,
+            "stdev": 8.640987597877148,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 3.3333333333333335,
+            "stdev": 0.9428090415820634,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 50.11246,
+            "stdev": 1.4612129417256983,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        }
+      },
+      "note": "Each controller sees only telemetry and, for AI, a forecast from past ticks. The future schedule is not passed to the controller."
+    },
+    "memory_pressure": {
+      "scenario": "memory_pressure",
+      "seeds": [
+        7,
+        11,
+        21
+      ],
+      "controllers": [
+        "fixed",
+        "threshold",
+        "ai"
+      ],
+      "ticks": 40,
+      "identical_conditions": {
+        "initial_servers": 3,
+        "faults": [
+          {
+            "at": 6,
+            "kind": "memory_pressure",
+            "server_id": "app-2",
+            "duration": 24,
+            "magnitude": 7,
+            "recoverable": false
+          }
+        ],
+        "schedule": null
+      },
+      "runs": [
+        {
+          "ticks": 40,
+          "mean_latency_ms": 32.668124999999996,
+          "p95_latency_ms": 37.736,
+          "failed_requests": 0,
+          "successful_requests": 2191,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 480.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 50.993325,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 1,
+          "exhausted_incidents": 0,
+          "active_incidents": 1,
+          "unresolved_incidents": 1,
+          "arrived_requests": 2191,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "memory_pressure",
+          "seed": 7,
+          "actions": []
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 32.809375,
+          "p95_latency_ms": 38.129,
+          "failed_requests": 0,
+          "successful_requests": 2108,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 480.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 49.264175,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 1,
+          "exhausted_incidents": 0,
+          "active_incidents": 1,
+          "unresolved_incidents": 1,
+          "arrived_requests": 2108,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "memory_pressure",
+          "seed": 11,
+          "actions": []
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 32.813725,
+          "p95_latency_ms": 38.776,
+          "failed_requests": 0,
+          "successful_requests": 2236,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 480.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 51.93085,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 1,
+          "exhausted_incidents": 0,
+          "active_incidents": 1,
+          "unresolved_incidents": 1,
+          "arrived_requests": 2236,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "memory_pressure",
+          "seed": 21,
+          "actions": []
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.459225,
+          "p95_latency_ms": 28.674,
+          "failed_requests": 0,
+          "successful_requests": 2191,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.0,
+          "estimated_cost": 480.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 47.12665,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2191,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "memory_pressure",
+          "seed": 7,
+          "actions": [
+            {
+              "tick": 13,
+              "action": "REPLACE_SERVER",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.474674999999998,
+          "p95_latency_ms": 28.082,
+          "failed_requests": 0,
+          "successful_requests": 2108,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.0,
+          "estimated_cost": 480.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 45.2271,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2108,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "memory_pressure",
+          "seed": 11,
+          "actions": [
+            {
+              "tick": 13,
+              "action": "REPLACE_SERVER",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.431625,
+          "p95_latency_ms": 27.807,
+          "failed_requests": 0,
+          "successful_requests": 2236,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 6.0,
+          "estimated_cost": 480.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 48.129599999999996,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2236,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "memory_pressure",
+          "seed": 21,
+          "actions": [
+            {
+              "tick": 13,
+              "action": "REPLACE_SERVER",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.459225,
+          "p95_latency_ms": 28.674,
+          "failed_requests": 0,
+          "successful_requests": 2191,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.0,
+          "estimated_cost": 480.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 47.12665,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2191,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "memory_pressure",
+          "seed": 7,
+          "actions": [
+            {
+              "tick": 13,
+              "action": "REPLACE_SERVER",
+              "outcome": "started",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.474674999999998,
+          "p95_latency_ms": 28.082,
+          "failed_requests": 0,
+          "successful_requests": 2108,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.0,
+          "estimated_cost": 480.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 45.2271,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2108,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "memory_pressure",
+          "seed": 11,
+          "actions": [
+            {
+              "tick": 13,
+              "action": "REPLACE_SERVER",
+              "outcome": "started",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.431625,
+          "p95_latency_ms": 27.807,
+          "failed_requests": 0,
+          "successful_requests": 2236,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 6.0,
+          "estimated_cost": 480.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 48.129599999999996,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2236,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "memory_pressure",
+          "seed": 21,
+          "actions": [
+            {
+              "tick": 13,
+              "action": "REPLACE_SERVER",
+              "outcome": "started",
+              "used_ml": true
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "fixed": {
+          "mean_latency_ms": {
+            "mean": 32.76374166666667,
+            "stdev": 0.06763451206464403,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 38.21366666666667,
+            "stdev": 0.42877836802815883,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": null,
+            "stdev": null,
+            "n": 0
+          },
+          "estimated_cost": {
+            "mean": 480.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 50.72945,
+            "stdev": 1.1045395422603324,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 1,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 1,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 1,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "threshold": {
+          "mean_latency_ms": {
+            "mean": 25.455175,
+            "stdev": 0.017806880692585233,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 28.187666666666665,
+            "stdev": 0.36175160292972075,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": 5.333333333333333,
+            "stdev": 0.4714045207910317,
+            "n": 3
+          },
+          "estimated_cost": {
+            "mean": 480.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 46.82778333333333,
+            "stdev": 1.2036382418410518,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "ai": {
+          "mean_latency_ms": {
+            "mean": 25.455175,
+            "stdev": 0.017806880692585233,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 28.187666666666665,
+            "stdev": 0.36175160292972075,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": 5.333333333333333,
+            "stdev": 0.4714045207910317,
+            "n": 3
+          },
+          "estimated_cost": {
+            "mean": 480.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 46.82778333333333,
+            "stdev": 1.2036382418410518,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        }
+      },
+      "note": "Each controller sees only telemetry and, for AI, a forecast from past ticks. The future schedule is not passed to the controller."
+    },
+    "server_crash": {
+      "scenario": "server_crash",
+      "seeds": [
+        7,
+        11,
+        21
+      ],
+      "controllers": [
+        "fixed",
+        "threshold",
+        "ai"
+      ],
+      "ticks": 36,
+      "identical_conditions": {
+        "initial_servers": 3,
+        "faults": [
+          {
+            "at": 10,
+            "kind": "server_crash",
+            "server_id": "app-2",
+            "duration": 1,
+            "magnitude": 1
+          }
+        ],
+        "schedule": null
+      },
+      "runs": [
+        {
+          "ticks": 36,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1981,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 432.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 63.20602777777778,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 1,
+          "exhausted_incidents": 0,
+          "active_incidents": 1,
+          "unresolved_incidents": 1,
+          "arrived_requests": 1981,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "server_crash",
+          "seed": 7,
+          "actions": []
+        },
+        {
+          "ticks": 36,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1886,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 432.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 59.88425,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 1,
+          "exhausted_incidents": 0,
+          "active_incidents": 1,
+          "unresolved_incidents": 1,
+          "arrived_requests": 1886,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "server_crash",
+          "seed": 11,
+          "actions": []
+        },
+        {
+          "ticks": 36,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2011,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 432.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 63.75002777777778,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 1,
+          "exhausted_incidents": 0,
+          "active_incidents": 1,
+          "unresolved_incidents": 1,
+          "arrived_requests": 2011,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "server_crash",
+          "seed": 21,
+          "actions": []
+        },
+        {
+          "ticks": 36,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1981,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.0,
+          "estimated_cost": 432.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 47.75461111111111,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 1981,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "server_crash",
+          "seed": 7,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "RESTART_SERVER",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 36,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1886,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.0,
+          "estimated_cost": 432.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 45.439861111111114,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 1886,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "server_crash",
+          "seed": 11,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "RESTART_SERVER",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 36,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2011,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.0,
+          "estimated_cost": 432.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 48.414361111111106,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2011,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "server_crash",
+          "seed": 21,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "RESTART_SERVER",
+              "outcome": "started",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 36,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1981,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.0,
+          "estimated_cost": 432.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 47.75461111111111,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 1981,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "server_crash",
+          "seed": 7,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "RESTART_SERVER",
+              "outcome": "started",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 36,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1886,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.0,
+          "estimated_cost": 432.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 45.439861111111114,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 1886,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "server_crash",
+          "seed": 11,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "RESTART_SERVER",
+              "outcome": "started",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 36,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 2011,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": 5.0,
+          "estimated_cost": 432.0,
+          "scaling_actions": 0,
+          "restart_actions": 1,
+          "mean_cpu": 48.414361111111106,
+          "final_replicas": 3,
+          "resolved_incidents": 1,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 2011,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "server_crash",
+          "seed": 21,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "RESTART_SERVER",
+              "outcome": "started",
+              "used_ml": true
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "fixed": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": null,
+            "stdev": null,
+            "n": 0
+          },
+          "estimated_cost": {
+            "mean": 432.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 62.28010185185185,
+            "stdev": 1.7086180716232755,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 1,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 1,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 1,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "threshold": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": 5.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "estimated_cost": {
+            "mean": 432.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 47.20294444444444,
+            "stdev": 1.2754514614659187,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "ai": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": 5.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "estimated_cost": {
+            "mean": 432.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 47.20294444444444,
+            "stdev": 1.2754514614659187,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        }
+      },
+      "note": "Each controller sees only telemetry and, for AI, a forecast from past ticks. The future schedule is not passed to the controller."
+    },
+    "low_demand": {
+      "scenario": "low_demand",
+      "seeds": [
+        7,
+        11,
+        21
+      ],
+      "controllers": [
+        "fixed",
+        "threshold",
+        "ai"
+      ],
+      "ticks": 40,
+      "identical_conditions": {
+        "initial_servers": 5,
+        "faults": [],
+        "schedule": "low_demand_schedule"
+      },
+      "runs": [
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 830,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 800.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 10.375,
+          "final_replicas": 5,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 830,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "low_demand",
+          "seed": 7,
+          "actions": []
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 812,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 800.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 10.15,
+          "final_replicas": 5,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 812,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "low_demand",
+          "seed": 11,
+          "actions": []
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 876,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 800.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 10.95,
+          "final_replicas": 5,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 876,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "low_demand",
+          "seed": 21,
+          "actions": []
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 830,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 488.0,
+          "scaling_actions": 3,
+          "restart_actions": 0,
+          "mean_cpu": 16.639599999999998,
+          "final_replicas": 2,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 830,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "low_demand",
+          "seed": 7,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": false
+            },
+            {
+              "tick": 14,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": false
+            },
+            {
+              "tick": 18,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 812,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 504.0,
+          "scaling_actions": 3,
+          "restart_actions": 0,
+          "mean_cpu": 15.723925,
+          "final_replicas": 2,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 812,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "low_demand",
+          "seed": 11,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": false
+            },
+            {
+              "tick": 14,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": false
+            },
+            {
+              "tick": 22,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 876,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 488.0,
+          "scaling_actions": 3,
+          "restart_actions": 0,
+          "mean_cpu": 17.477075,
+          "final_replicas": 2,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 876,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "low_demand",
+          "seed": 21,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": false
+            },
+            {
+              "tick": 14,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": false
+            },
+            {
+              "tick": 18,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": false
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 830,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 416.0,
+          "scaling_actions": 3,
+          "restart_actions": 0,
+          "mean_cpu": 18.566650000000003,
+          "final_replicas": 2,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 830,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "low_demand",
+          "seed": 7,
+          "actions": [
+            {
+              "tick": 4,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 8,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 12,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 812,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 416.0,
+          "scaling_actions": 3,
+          "restart_actions": 0,
+          "mean_cpu": 18.2448,
+          "final_replicas": 2,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 812,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "low_demand",
+          "seed": 11,
+          "actions": [
+            {
+              "tick": 4,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 8,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 12,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 40,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 876,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 416.0,
+          "scaling_actions": 3,
+          "restart_actions": 0,
+          "mean_cpu": 19.440625,
+          "final_replicas": 2,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 0,
+          "active_incidents": 0,
+          "unresolved_incidents": 0,
+          "arrived_requests": 876,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "low_demand",
+          "seed": 21,
+          "actions": [
+            {
+              "tick": 4,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 8,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 12,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "fixed": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": null,
+            "stdev": null,
+            "n": 0
+          },
+          "estimated_cost": {
+            "mean": 800.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 10.491666666666667,
+            "stdev": 0.3368563821901285,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 5,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "threshold": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": null,
+            "stdev": null,
+            "n": 0
+          },
+          "estimated_cost": {
+            "mean": 493.3333333333333,
+            "stdev": 7.542472332656507,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 16.613533333333333,
+            "stdev": 0.7159577892391576,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 2,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "ai": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": null,
+            "stdev": null,
+            "n": 0
+          },
+          "estimated_cost": {
+            "mean": 416.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 18.75069166666667,
+            "stdev": 0.5052411034732709,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 2,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        }
+      },
+      "note": "Each controller sees only telemetry and, for AI, a forecast from past ticks. The future schedule is not passed to the controller."
+    },
+    "failed_recovery": {
+      "scenario": "failed_recovery",
+      "seeds": [
+        7,
+        11,
+        21
+      ],
+      "controllers": [
+        "fixed",
+        "threshold",
+        "ai"
+      ],
+      "ticks": 24,
+      "identical_conditions": {
+        "initial_servers": 3,
+        "faults": [
+          {
+            "at": 8,
+            "kind": "recovery_failure",
+            "server_id": "app-1",
+            "duration": 1,
+            "magnitude": 5
+          },
+          {
+            "at": 8,
+            "kind": "server_crash",
+            "server_id": "app-1",
+            "duration": 1,
+            "magnitude": 1
+          }
+        ],
+        "schedule": null
+      },
+      "runs": [
+        {
+          "ticks": 24,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1275,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 288.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 59.826375000000006,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 1,
+          "exhausted_incidents": 0,
+          "active_incidents": 1,
+          "unresolved_incidents": 1,
+          "arrived_requests": 1275,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "failed_recovery",
+          "seed": 7,
+          "actions": []
+        },
+        {
+          "ticks": 24,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1262,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 288.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 59.409708333333334,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 1,
+          "exhausted_incidents": 0,
+          "active_incidents": 1,
+          "unresolved_incidents": 1,
+          "arrived_requests": 1262,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "failed_recovery",
+          "seed": 11,
+          "actions": []
+        },
+        {
+          "ticks": 24,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1374,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 288.0,
+          "scaling_actions": 0,
+          "restart_actions": 0,
+          "mean_cpu": 64.60070833333333,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 1,
+          "exhausted_incidents": 0,
+          "active_incidents": 1,
+          "unresolved_incidents": 1,
+          "arrived_requests": 1374,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "fixed",
+          "scenario": "failed_recovery",
+          "seed": 21,
+          "actions": []
+        },
+        {
+          "ticks": 24,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1275,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 288.0,
+          "scaling_actions": 0,
+          "restart_actions": 2,
+          "mean_cpu": 45.08683333333334,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 2,
+          "active_incidents": 2,
+          "unresolved_incidents": 2,
+          "arrived_requests": 1275,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "failed_recovery",
+          "seed": 7,
+          "actions": []
+        },
+        {
+          "ticks": 24,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1262,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 288.0,
+          "scaling_actions": 0,
+          "restart_actions": 2,
+          "mean_cpu": 44.82641666666667,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 2,
+          "active_incidents": 2,
+          "unresolved_incidents": 2,
+          "arrived_requests": 1262,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "failed_recovery",
+          "seed": 11,
+          "actions": []
+        },
+        {
+          "ticks": 24,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1374,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 288.0,
+          "scaling_actions": 0,
+          "restart_actions": 2,
+          "mean_cpu": 48.94104166666667,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 2,
+          "active_incidents": 2,
+          "unresolved_incidents": 2,
+          "arrived_requests": 1374,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "threshold",
+          "scenario": "failed_recovery",
+          "seed": 21,
+          "actions": []
+        },
+        {
+          "ticks": 24,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1275,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 320.0,
+          "scaling_actions": 4,
+          "restart_actions": 2,
+          "mean_cpu": 43.35941666666667,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 2,
+          "active_incidents": 2,
+          "unresolved_incidents": 2,
+          "arrived_requests": 1275,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "failed_recovery",
+          "seed": 7,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 14,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 18,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 22,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 24,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1262,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 320.0,
+          "scaling_actions": 4,
+          "restart_actions": 2,
+          "mean_cpu": 42.8125,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 2,
+          "active_incidents": 2,
+          "unresolved_incidents": 2,
+          "arrived_requests": 1262,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "failed_recovery",
+          "seed": 11,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 14,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 18,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 22,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        },
+        {
+          "ticks": 24,
+          "mean_latency_ms": 25.0,
+          "p95_latency_ms": 25.0,
+          "failed_requests": 0,
+          "successful_requests": 1374,
+          "sla_violation_ticks": 0,
+          "mean_recovery_ticks": null,
+          "estimated_cost": 320.0,
+          "scaling_actions": 4,
+          "restart_actions": 2,
+          "mean_cpu": 46.927166666666665,
+          "final_replicas": 3,
+          "resolved_incidents": 0,
+          "open_incidents": 0,
+          "exhausted_incidents": 2,
+          "active_incidents": 2,
+          "unresolved_incidents": 2,
+          "arrived_requests": 1374,
+          "queued_requests": 0,
+          "request_conservation_error": 0,
+          "controller": "ai",
+          "scenario": "failed_recovery",
+          "seed": 21,
+          "actions": [
+            {
+              "tick": 10,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 14,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            },
+            {
+              "tick": 18,
+              "action": "SCALE_UP",
+              "outcome": "started",
+              "used_ml": true
+            },
+            {
+              "tick": 22,
+              "action": "SCALE_DOWN",
+              "outcome": "removed",
+              "used_ml": true
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "fixed": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": null,
+            "stdev": null,
+            "n": 0
+          },
+          "estimated_cost": {
+            "mean": 288.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 61.278930555555554,
+            "stdev": 2.3550029697761117,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 1,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 1,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 1,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "threshold": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": null,
+            "stdev": null,
+            "n": 0
+          },
+          "estimated_cost": {
+            "mean": 288.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 46.28476388888889,
+            "stdev": 1.8812784544216177,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 2,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 2,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 2,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        },
+        "ai": {
+          "mean_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "p95_latency_ms": {
+            "mean": 25.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "failed_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "sla_violation_ticks": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_recovery_ticks": {
+            "mean": null,
+            "stdev": null,
+            "n": 0
+          },
+          "estimated_cost": {
+            "mean": 320.0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "scaling_actions": {
+            "mean": 4,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "mean_cpu": {
+            "mean": 44.36636111111111,
+            "stdev": 1.8244767798088646,
+            "n": 3
+          },
+          "final_replicas": {
+            "mean": 3,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "unresolved_incidents": {
+            "mean": 2,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "open_incidents": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "exhausted_incidents": {
+            "mean": 2,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "active_incidents": {
+            "mean": 2,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "queued_requests": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          },
+          "request_conservation_error": {
+            "mean": 0,
+            "stdev": 0.0,
+            "n": 3
+          }
+        }
+      },
+      "note": "Each controller sees only telemetry and, for AI, a forecast from past ticks. The future schedule is not passed to the controller."
+    }
+  }
+}

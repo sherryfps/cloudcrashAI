@@ -1,0 +1,11 @@
+{
+  "name": "causal_union_compact_if_0.01_fixed_hgb_15_1_0.65_24",
+  "seed": 42,
+  "rule": "Alert iff original prefix compact_IF1% OR fixed cross-series HGB(probability>.65 with24-observation causal persistence) alerts. No back-filling or threshold search.",
+  "evaluation_status": "Post-hoc development cross-validation after inspecting component complementarity; no fresh-holdout or real-incident-accuracy claim.",
+  "source_component_protocol_sha256": "3fb6dc83523435023146128e31b2efe7354ebb4b1447a333b87e316760471cfd",
+  "source_cv_predictions_sha256": "7f0a258130be6a28b3c0c532cf7ae3e6841f6399a8c60e59aed67c808f2ba0fa",
+  "preserve_baseline_event_detection": true,
+  "fit_scoring_tail_labels": false,
+  "sha256": "9048c52ef6668a07a77a4f207f4261ec4b59781225e8639a756e5eb722e694a2"
+}

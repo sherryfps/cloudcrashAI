@@ -1,0 +1,21 @@
+{
+  "model_version": "nab-hybrid-9048c52ef6668a07",
+  "artifact_reload_exactly_reproduced_predictions": [
+    {
+      "series": "artificialNoAnomaly/art_daily_no_noise.csv",
+      "rows": 1612,
+      "alerts": 497
+    },
+    {
+      "series": "artificialWithAnomaly/art_daily_jumpsup.csv",
+      "rows": 1612,
+      "alerts": 466
+    }
+  ],
+  "outer_folds": 47,
+  "whole_series_fitting_disjoint": true,
+  "all_scoring_tails_excluded_from_supervised_fit": true,
+  "parameters_retuned_after_cv": false,
+  "hybrid_evaluation_status": "post_hoc_descriptive_cross_validation_and_synthetic_validation",
+  "tests_passed": 9
+}

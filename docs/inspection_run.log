@@ -1,0 +1,36 @@
+profiled 100/1250 sources
+profiled 200/1250 sources
+profiled 300/1250 sources
+profiled 400/1250 sources
+profiled 500/1250 sources
+profiled 600/1250 sources
+profiled 700/1250 sources
+profiled 800/1250 sources
+profiled 900/1250 sources
+profiled 1000/1250 sources
+profiled 1100/1250 sources
+profiled 1200/1250 sources
+{
+  "files": 1250,
+  "rows": 11221800,
+  "clean_rows": 10769223,
+  "source_errors": [],
+  "gaps": {
+    "file_order_steps": 11220550,
+    "file_order_non_300": 1757446,
+    "file_order_non_300_rate": 0.156627438048937,
+    "sorted_unique_steps": 10767973,
+    "sorted_unique_non_300": 1304869,
+    "sorted_unique_non_300_rate": 0.12118056016670918,
+    "duplicate_timestamps": 452577,
+    "configured_interval_seconds": 300.0,
+    "note": "Legacy non_300 keys mean deviations from configured_interval_seconds; sorted steps use canonical deduplicated per-entity timestamps."
+  },
+  "supported_tasks_by_file_count": {
+    "cpu_forecast": 1250,
+    "memory_forecast": 1249,
+    "anomaly_detection": 1250,
+    "failure_classification": 0
+  }
+}
+Wrote C:\Users\hrish\Desktop\cloud\data\processed\dataset_profile.json

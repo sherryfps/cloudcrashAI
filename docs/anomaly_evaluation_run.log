@@ -1,0 +1,22 @@
+Preprocessing pipeline reloaded; version, features and medians verified.
+cpu: selected random_forest by lowest temporal validation MAE, including baselines
+  validation: n=73434 MAE=0.6685 RMSE=3.1708 R2=0.9776 (recomputed)
+  test: n=73752 MAE=0.7270 RMSE=3.5845 R2=0.9568 (recomputed)
+  holdout_vms: n=33208 MAE=0.1726 RMSE=0.6570 R2=0.8808 (recomputed)
+  audit_vms: n=43406 MAE=0.5213 RMSE=2.9358 R2=0.9790 (recomputed)
+memory: selected xgboost by lowest mean of temporal and unseen-VM group-validation MAE, each normalized to persistence
+  validation: n=73432 MAE=1.7661 RMSE=3.2379 R2=0.9308 (recomputed)
+  test: n=73752 MAE=1.7573 RMSE=3.4071 R2=0.9260 (recomputed)
+  holdout_vms: n=33208 MAE=3.0496 RMSE=4.4092 R2=0.9252 (recomputed)
+  audit_vms: n=43405 MAE=2.2437 RMSE=4.3291 R2=0.8329 (recomputed)
+Purged temporal rows: 132206
+synthetic_anomaly_test: F1=0.8923, FPR=0.0101 (recomputed)
+audit_anomaly_test: F1=0.9112, FPR=0.0087 (recomputed)
+Raw telemetry burst audit: F1=0.7556 (recomputed)
+anomaly: {"available": true, "detector": "CausalResourceDetector", "train_rows": 361207, "calibration_rows": 73422, "threshold": 1.0, "held_out_alert_rate": 0.010061699098243948, "note": "Causal CPU/memory deviations use separately calibrated resource cutoffs. Selection uses varied raw validation bursts under a 1% unchanged-validation alert budget. VM traces have no incident labels; an alert rate is not verified real-world specificity."}
+synthetic_anomaly_test: {"precision": 0.8330197554092192, "recall": 0.9606726335774343, "f1": 0.8923038166015871, "false_positive_rate": 0.010134460018841532, "limitation": "This is not real incident-detection accuracy."}
+nab_anomaly_test: {"note": "The causal union was added after inspecting component results. These measurements are descriptive development cross-validation, not an untouched final estimate. Higher recall costs more false alarms.", "status": "scored", "winner": "causal_union_compact_if_0.01_fixed_hgb_15_1_0.65_24", "series_count": 39, "macro_precision": 0.411280258565533, "macro_recall": 0.24038450951391085, "macro_f1": 0.2276213541088716, "micro": {"precision": 0.31724137931034485, "recall": 0.288754122779019, "f1": 0.3023281719950986, "false_positive_rate": 0.05959109551306903, "true_positives": 2714, "false_positives": 5841, "positives": 9399, "rows": 107417}, "events": {"windows": 39, "detected_windows": 37, "window_recall": 0.9487179487179487, "mean_detection_delay_samples": 62.91891891891892}}
+simulator_model: {"train_rows": 1388, "test_rows": 432, "test_metrics": {"mae": 3.999824095160873, "rmse": 5.00560897920474, "r2": 0.7946372114696532}, "limitation": "These metrics are on simulator telemetry. They are not VM-trace accuracy and are not evidence of transfer."}
+failure_classifier: {"trained": false, "reason": "No trustworthy incident-type label mapping is configured. NAB windows are anomaly intervals, not failure classes."}
+NAB primary report matches versioned study and prediction evidence checksum.
+All available artifacts reloaded; selected trace forecast metrics recomputed successfully.

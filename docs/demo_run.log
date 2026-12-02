@@ -1,0 +1,12 @@
+tick 14 controller ai
+  app-1    HEALTHY      cpu   45.0 load  18 restarts 0
+  app-2    HEALTHY      cpu   45.0 load  18 restarts 1
+  app-3    HEALTHY      cpu   42.5 load  17 restarts 0
+open or unresolved incidents: 0
+  inc-1 server_crash resolved server app-2
+last action NO_ACTION ml=True outcome=no_action
+forecast source simulator_trained_model cpu 45.14800262451172
+Dashboard:
+  .\.venv\Scripts\python.exe -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000
+  cd frontend; npm run dev
+  open http://localhost:3000/control

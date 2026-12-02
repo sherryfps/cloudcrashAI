@@ -1,0 +1,47 @@
+simulation:
+  tick_seconds: 5
+  startup_ticks: 3
+  recover_ticks: 2
+  base_arrivals_per_tick: 54
+  server_request_capacity: 40
+  max_queue_factor: 4
+  min_replicas: 2
+  max_replicas: 8
+  initial_servers: 3
+  cpu_scale_up_threshold: 75
+  cpu_scale_down_threshold: 35
+  memory_scale_up_threshold: 80
+  sustain_ticks: 3
+  scale_cooldown_ticks: 4
+  max_restarts_per_server: 2
+  sla_latency_ms: 80
+  cost_per_server_tick: 4
+  # Hard recurring-spend ceiling: replicas * cost_per_server_tick.
+  cost_budget_per_tick: 32
+  min_serving_replicas: 1
+  # Reserve this fraction of remaining effective capacity before disruption.
+  capacity_headroom: 0.15
+  base_service_ms: 25
+  seed: 42
+  playback_speed: 1
+
+objective:
+  sla_cpu_threshold: 78
+  sla_cpu_weight: 5
+  sla_cpu_critical: 90
+  sla_cpu_critical_weight: 8
+  scale_up_penalty: 3
+  scale_down_penalty: 2
+  restart_penalty: 6
+  replace_penalty: 9
+  reroute_penalty: 3
+  restart_disruption: 8
+  replace_disruption: 12
+  reroute_disruption: 4
+  offline_no_action_penalty: 40
+  recover_offline_bonus: 28
+  anomaly_action_bonus: 7
+  recent_restart_memory_penalty: 22
+  latency_weight: 0.12
+  queue_weight: 0.15
+  scale_up_startup_credit: 0.35

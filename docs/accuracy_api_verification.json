@@ -1,0 +1,9 @@
+{
+  "version": "cloudpilot-20261117T160115256066Z",
+  "cpu_model": "random_forest",
+  "memory_model": "xgboost",
+  "confirmation_vms": 20,
+  "forecast_timestamps_passed": true,
+  "anomaly_inference_passed": true,
+  "load_errors": {}
+}

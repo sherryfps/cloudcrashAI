@@ -1,0 +1,109 @@
+{
+  "model_version": "cloudpilot-20261117T160115256066Z",
+  "previous_model_version": "cloudpilot-20261116T185532652015Z",
+  "confirmation_protocol": "Reserved after initial development diagnostics, before expanded-training results. Excluded from fitting and selection.",
+  "confirmation_vm_ids": [
+    "1037",
+    "1191",
+    "212",
+    "242",
+    "290",
+    "315",
+    "370",
+    "577",
+    "583",
+    "791",
+    "83",
+    "832",
+    "841",
+    "871",
+    "892",
+    "895",
+    "896",
+    "902",
+    "976",
+    "988"
+  ],
+  "memory_confirmation": {
+    "previous_random_forest": {
+      "rows": 89934,
+      "mae": 2.7592796975059697,
+      "rmse": 4.577447832250941,
+      "r2": 0.7835966057169178,
+      "macro_vm_mae": 2.714537838219562
+    },
+    "selected": {
+      "rows": 89934,
+      "mae": 2.2135916321075313,
+      "rmse": 3.753494362375716,
+      "r2": 0.8544913547573938,
+      "macro_vm_mae": 2.16824537999502
+    },
+    "persistence": {
+      "mae": 2.3736996574461036,
+      "rmse": 4.619929080699659,
+      "r2": 0.779561280723613
+    },
+    "rolling_mean_6": {
+      "mae": 2.323589394097777,
+      "rmse": 4.514711039426425,
+      "r2": 0.7894878440199803
+    }
+  },
+  "same_cohort_spikes": {
+    "previous": {
+      "protocol": "feature-space spikes injected into held-out VM rows",
+      "limitation": "This is not real incident-detection accuracy.",
+      "injected_fraction": 0.05,
+      "rows": 16309,
+      "precision": 0.1102514506769826,
+      "recall": 0.06993865030674846,
+      "f1": 0.08558558558558559,
+      "false_positive_rate": 0.029688911836840068,
+      "true_positives": 57,
+      "false_positives": 460,
+      "seed": 42
+    },
+    "selected": {
+      "protocol": "feature-space spikes injected into held-out VM rows",
+      "limitation": "This is not real incident-detection accuracy.",
+      "injected_fraction": 0.05,
+      "rows": 16309,
+      "precision": 0.928743961352657,
+      "recall": 0.943558282208589,
+      "f1": 0.9360925136944613,
+      "false_positive_rate": 0.0038079256486381824,
+      "true_positives": 769,
+      "false_positives": 59,
+      "seed": 42
+    }
+  },
+  "confirmation_spikes": {
+    "protocol": "feature-space spikes injected into held-out VM rows",
+    "limitation": "This is not real incident-detection accuracy.",
+    "injected_fraction": 0.05,
+    "rows": 94924,
+    "precision": 0.9045351004348726,
+    "recall": 0.9203539823008849,
+    "f1": 0.9123759791122715,
+    "false_positive_rate": 0.005112111601499257,
+    "true_positives": 4368,
+    "false_positives": 461,
+    "seed": 65579
+  },
+  "confirmation_raw_bursts": {
+    "protocol": "Three-observation CPU +/-30pp and memory +/-20pp bursts in additional audit VM raw telemetry; bounded 0..100; history recomputed causally.",
+    "limitation": "Injected labels, not real incident accuracy.",
+    "seed": 65581,
+    "precision": 0.7347670250896058,
+    "recall": 0.4296192804750262,
+    "f1": 0.5422085078245537,
+    "false_positive_rate": 0.0048228891713103265,
+    "true_positives": 1230,
+    "false_positives": 444,
+    "positives": 2863,
+    "rows": 94924
+  },
+  "inference_verified": true
+}
+Verified model comparisons and inference; saved C:\Users\hrish\Desktop\cloud\models\accuracy_comparison.json

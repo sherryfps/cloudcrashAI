@@ -1,0 +1,210 @@
+{
+  "source": "data/2013-8",
+  "files": 1250,
+  "rows": 11221800,
+  "clean_rows": 10769223,
+  "bad_rows": 452577,
+  "duplicate_timestamps": 452577,
+  "empty_fields": 0,
+  "expected_header": [
+    "Timestamp [ms]",
+    "CPU cores",
+    "CPU capacity provisioned [MHZ]",
+    "CPU usage [MHZ]",
+    "CPU usage [%]",
+    "Memory capacity provisioned [KB]",
+    "Memory usage [KB]",
+    "Disk read throughput [KB/s]",
+    "Disk write throughput [KB/s]",
+    "Network received throughput [KB/s]",
+    "Network transmitted throughput [KB/s]"
+  ],
+  "delimiter": ";",
+  "schemas": [
+    {
+      "columns": [
+        {
+          "name": "Timestamp [ms]",
+          "dtype": "int64"
+        },
+        {
+          "name": "CPU cores",
+          "dtype": "int64"
+        },
+        {
+          "name": "CPU capacity provisioned [MHZ]",
+          "dtype": "float64"
+        },
+        {
+          "name": "CPU usage [MHZ]",
+          "dtype": "float64"
+        },
+        {
+          "name": "CPU usage [%]",
+          "dtype": "float64"
+        },
+        {
+          "name": "Memory capacity provisioned [KB]",
+          "dtype": "float64"
+        },
+        {
+          "name": "Memory usage [KB]",
+          "dtype": "float64"
+        },
+        {
+          "name": "Disk read throughput [KB/s]",
+          "dtype": "float64"
+        },
+        {
+          "name": "Disk write throughput [KB/s]",
+          "dtype": "float64"
+        },
+        {
+          "name": "Network received throughput [KB/s]",
+          "dtype": "float64"
+        },
+        {
+          "name": "Network transmitted throughput [KB/s]",
+          "dtype": "float64"
+        }
+      ],
+      "example_file": "1250.csv"
+    }
+  ],
+  "recursive_data_inventory": {
+    ".csv": 2287,
+    ".json": 21,
+    ".parquet": 2
+  },
+  "source_errors": [],
+  "missing_values": {
+    "Timestamp [ms]": 0,
+    "CPU cores": 0,
+    "CPU capacity provisioned [MHZ]": 0,
+    "CPU usage [MHZ]": 0,
+    "CPU usage [%]": 0,
+    "Memory capacity provisioned [KB]": 0,
+    "Memory usage [KB]": 0,
+    "Disk read throughput [KB/s]": 0,
+    "Disk write throughput [KB/s]": 0,
+    "Network received throughput [KB/s]": 0,
+    "Network transmitted throughput [KB/s]": 0
+  },
+  "missing_mapped_columns_by_file_count": {},
+  "supported_tasks_by_file_count": {
+    "cpu_forecast": 1250,
+    "memory_forecast": 1249,
+    "anomaly_detection": 1250,
+    "failure_classification": 0
+  },
+  "timestamp": {
+    "min": 1376314846.0,
+    "max": 1378906798.0,
+    "span_days": 29.999444444444446,
+    "measured_unit": "unix_seconds after configured conversion",
+    "interpreted_source_unit": "unix_seconds",
+    "nominal_step_seconds": 300.0
+  },
+  "gaps": {
+    "file_order_steps": 11220550,
+    "file_order_non_300": 1757446,
+    "file_order_non_300_rate": 0.156627438048937,
+    "sorted_unique_steps": 10767973,
+    "sorted_unique_non_300": 1304869,
+    "sorted_unique_non_300_rate": 0.12118056016670918,
+    "duplicate_timestamps": 452577,
+    "configured_interval_seconds": 300.0,
+    "note": "Legacy non_300 keys mean deviations from configured_interval_seconds; sorted steps use canonical deduplicated per-entity timestamps."
+  },
+  "rows_per_file": {
+    "min": 5,
+    "max": 23692,
+    "p50": 8618.0,
+    "p90": 8640.0,
+    "files_under_100_rows": 9,
+    "empty_files": 0
+  },
+  "cpu_cores": {
+    "n": 10769223,
+    "min": 0.0,
+    "max": 32.0,
+    "mean": 2.9513332577475646
+  },
+  "cpu_capacity_mhz": {
+    "n": 10769223,
+    "min": 0.0,
+    "max": 86399.988608,
+    "mean": 7899.477557981608
+  },
+  "cpu_usage_mhz": {
+    "n": 10769223,
+    "min": 0.0,
+    "max": 63876.55386690001,
+    "mean": 1211.1772674199156
+  },
+  "cpu_usage_pct": {
+    "n": 10769223,
+    "min": 0.0,
+    "max": 186.6,
+    "mean": 7.518937032391103,
+    "rows_above_100": 319082,
+    "rows_negative": 0
+  },
+  "memory_capacity_kb": {
+    "n": 10769223,
+    "min": 0.0,
+    "max": 536309760.0,
+    "mean": 9983925.736799488
+  },
+  "memory_usage_kb": {
+    "n": 10769223,
+    "min": 0.0,
+    "max": 402653184.0,
+    "mean": 578077.3158740103
+  },
+  "disk_read_kb_s": {
+    "n": 10769223,
+    "min": 0.0,
+    "max": 1444406.933333333,
+    "mean": 316.8486432044861
+  },
+  "disk_write_kb_s": {
+    "n": 10769223,
+    "min": 0.0,
+    "max": 192405.8,
+    "mean": 70.62019966207122
+  },
+  "net_rx_kb_s": {
+    "n": 10769223,
+    "min": 0.0,
+    "max": 879122.5,
+    "mean": 57.4193500847132
+  },
+  "net_tx_kb_s": {
+    "n": 10769223,
+    "min": 0.0,
+    "max": 3269598.125,
+    "mean": 56.717767916206945
+  },
+  "memory_usage_pct": {
+    "n": 9630460,
+    "min": 0.0,
+    "max": 149.41175961055384,
+    "mean": 10.090845418900534
+  },
+  "memory_usage_pct_when_valid": {
+    "n": 9630460,
+    "min": 0.0,
+    "max": 149.41175961055384,
+    "mean": 10.090845418900534,
+    "valid_range": [
+      0,
+      150
+    ],
+    "zero_capacity_rows": 1589208,
+    "usage_above_capacity_rows": 47592,
+    "rows_above_150": 537,
+    "rows_negative": 0
+  },
+  "original_files_modified": false
+}

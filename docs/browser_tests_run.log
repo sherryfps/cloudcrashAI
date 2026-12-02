@@ -1,0 +1,25 @@
+
+> cloudpilot-frontend@1.0.0 test:e2e
+> playwright test
+
+[WebServer] (node:5584) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 10 tests using 1 worker
+
+(node:10656) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [desktop] › e2e\acceptance.spec.ts:8:1 › all dashboards navigate and topology connections expose live server metrics (1.4s)
+  ok  2 [desktop] › e2e\acceptance.spec.ts:32:1 › dataset inference and model dashboards show real scores and plots (1.4s)
+  ok  3 [desktop] › e2e\acceptance.spec.ts:62:1 › crash injection produces a recovery action and a verified incident timeline (2.6s)
+  ok  4 [desktop] › e2e\acceptance.spec.ts:79:1 › settings apply initial count and reject invalid updates without changing the live configuration (719ms)
+  ok  5 [desktop] › e2e\acceptance.spec.ts:95:1 › seeded comparisons render measured charts and variability (7.9s)
+(node:13892) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  6 [mobile] › e2e\acceptance.spec.ts:8:1 › all dashboards navigate and topology connections expose live server metrics (1.7s)
+  ok  7 [mobile] › e2e\acceptance.spec.ts:32:1 › dataset inference and model dashboards show real scores and plots (1.5s)
+  ok  8 [mobile] › e2e\acceptance.spec.ts:62:1 › crash injection produces a recovery action and a verified incident timeline (2.7s)
+  ok  9 [mobile] › e2e\acceptance.spec.ts:79:1 › settings apply initial count and reject invalid updates without changing the live configuration (880ms)
+  ok 10 [mobile] › e2e\acceptance.spec.ts:95:1 › seeded comparisons render measured charts and variability (8.4s)
+
+  10 passed (32.4s)

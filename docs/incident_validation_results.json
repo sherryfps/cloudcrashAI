@@ -1,0 +1,18 @@
+{
+  "status": "unavailable",
+  "real_incident_accuracy": "unverified",
+  "reason": "Primary VM incident annotations are not supplied.",
+  "annotation_path": "C:\\Users\\hrish\\Desktop\\cloud\\config\\incident_annotations.csv",
+  "required_columns": [
+    "vm_id",
+    "start_timestamp",
+    "end_timestamp",
+    "label"
+  ],
+  "required_labels": [
+    "incident",
+    "normal"
+  ],
+  "note": "NAB anomaly windows and synthetic injections do not verify incidents in the primary VM telemetry.",
+  "model_version": "cloudpilot-20261117T192436443259Z"
+}

@@ -1,0 +1,20 @@
+C:\Users\hrish\Desktop\cloud\.venv\Lib\site-packages\joblib\externals\loky\backend\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:
+[WinError 2] The system cannot find the file specified
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "C:\Users\hrish\Desktop\cloud\.venv\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\hrish\Desktop\cloud\.python\tools\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hrish\Desktop\cloud\.python\tools\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\hrish\Desktop\cloud\.python\tools\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pooled47 {"macro_precision": 0.4032260192724921, "macro_recall": 0.22762228403309154, "macro_f1": 0.21761138831085902, "micro": {"precision": 0.32307999600519327, "recall": 0.2514378983367014, "f1": 0.28279208007342976, "false_positive_rate": 0.058648945651515544, "true_positives": 3235, "false_positives": 6778, "positives": 12866, "rows": 128435}, "events": {"windows": 50, "detected_windows": 45, "window_recall": 0.9, "mean_detection_delay_samples": 60.53333333333333}}
+primary39 {"macro_precision": 0.411280258565533, "macro_recall": 0.24038450951391085, "macro_f1": 0.2276213541088716, "micro": {"precision": 0.31724137931034485, "recall": 0.288754122779019, "f1": 0.3023281719950986, "false_positive_rate": 0.05959109551306903, "true_positives": 2714, "false_positives": 5841, "positives": 9399, "rows": 107417}, "events": {"windows": 39, "detected_windows": 37, "window_recall": 0.9487179487179487, "mean_detection_delay_samples": 62.91891891891892}}
+original16 {"macro_precision": 0.31180274886271925, "macro_recall": 0.21965097050933668, "macro_f1": 0.16768929593898788, "micro": {"precision": 0.20444638186573671, "recall": 0.2784208964084298, "f1": 0.23576724896317708, "false_positive_rate": 0.11962506554798112, "true_positives": 938, "false_positives": 3650, "positives": 3369, "rows": 33881}, "events": {"windows": 14, "detected_windows": 12, "window_recall": 0.8571428571428571, "mean_detection_delay_samples": 66.25}}
+prior23 {"macro_precision": 0.47759859836740887, "macro_recall": 0.25420686885029364, "macro_f1": 0.2675760595554607, "micro": {"precision": 0.44769347113687924, "recall": 0.2945273631840796, "f1": 0.3553065919775933, "false_positive_rate": 0.03245637424821497, "true_positives": 1776, "false_positives": 2191, "positives": 6030, "rows": 73536}, "events": {"windows": 25, "detected_windows": 25, "window_recall": 1.0, "mean_detection_delay_samples": 61.32}}
+artificial11 {"macro_precision": 0.29815097422625536, "macro_recall": 0.28138957816377175, "macro_f1": 0.28476750357276703, "micro": {"precision": 0.15445382729501497, "recall": 0.2813895781637717, "f1": 0.1994372142103412, "false_positive_rate": 0.1974931602723166, "true_positives": 567, "false_positives": 3104, "positives": 2015, "rows": 17732}, "events": {"windows": 5, "detected_windows": 5, "window_recall": 1.0, "mean_detection_delay_samples": 27.4}}

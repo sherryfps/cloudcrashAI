@@ -1,0 +1,340 @@
+{
+  "previous_model_version": "cloudpilot-20261117T160115256066Z",
+  "configuration_frozen_before_confirmation": true,
+  "limitation": "VM burst labels are synthetic. Previous evaluation VMs are regression checks now; fresh VMs were reserved before selection.",
+  "previous_confirmation": {
+    "vm_ids": [
+      "83",
+      "212",
+      "242",
+      "290",
+      "315",
+      "370",
+      "577",
+      "583",
+      "791",
+      "832",
+      "841",
+      "871",
+      "892",
+      "895",
+      "896",
+      "902",
+      "976",
+      "988",
+      "1037",
+      "1191"
+    ],
+    "previous": {
+      "raw_bursts": {
+        "protocol": "Three-observation CPU +/-30pp and memory +/-20pp bursts in additional audit VM raw telemetry; bounded 0..100; history recomputed causally.",
+        "limitation": "Injected labels, not real incident accuracy.",
+        "seed": 65581,
+        "precision": 0.7347670250896058,
+        "recall": 0.4296192804750262,
+        "f1": 0.5422085078245537,
+        "false_positive_rate": 0.004823046340350649,
+        "true_positives": 1230,
+        "false_positives": 444,
+        "positives": 2863,
+        "rows": 94921,
+        "per_resource": {
+          "cpu": {
+            "precision": 0.7336532693461307,
+            "recall": 0.8186077643908969,
+            "f1": 0.7738057576716229,
+            "false_positive_rate": 0.004823046340350649,
+            "true_positives": 1223,
+            "false_positives": 444,
+            "positives": 1494,
+            "rows": 93552
+          },
+          "memory": {
+            "precision": 0.034782608695652174,
+            "recall": 0.011611030478955007,
+            "f1": 0.017410228509249184,
+            "false_positive_rate": 0.004823046340350649,
+            "true_positives": 16,
+            "false_positives": 444,
+            "positives": 1378,
+            "rows": 93436
+          }
+        },
+        "event_recall": 0.44953271028037384,
+        "events": 1070
+      },
+      "feature_spikes": {
+        "protocol": "feature-space spikes injected into held-out VM rows",
+        "limitation": "This is not real incident-detection accuracy.",
+        "injected_fraction": 0.05,
+        "rows": 94921,
+        "precision": 0.9061199000832639,
+        "recall": 0.9171934260429836,
+        "f1": 0.9116230366492146,
+        "false_positive_rate": 0.005001386193512614,
+        "true_positives": 4353,
+        "false_positives": 451,
+        "seed": 65583
+      }
+    },
+    "selected": {
+      "raw_bursts": {
+        "protocol": "Three-observation CPU +/-30pp and memory +/-20pp bursts in additional audit VM raw telemetry; bounded 0..100; history recomputed causally.",
+        "limitation": "Injected labels, not real incident accuracy.",
+        "seed": 65581,
+        "precision": 0.6331955109273479,
+        "recall": 0.7488648271044359,
+        "f1": 0.6861897903664587,
+        "false_positive_rate": 0.01349149449260249,
+        "true_positives": 2144,
+        "false_positives": 1242,
+        "positives": 2863,
+        "rows": 94921,
+        "per_resource": {
+          "cpu": {
+            "precision": 0.5071428571428571,
+            "recall": 0.8554216867469879,
+            "f1": 0.6367713004484304,
+            "false_positive_rate": 0.01349149449260249,
+            "true_positives": 1278,
+            "false_positives": 1242,
+            "positives": 1494,
+            "rows": 93552
+          },
+          "memory": {
+            "precision": 0.4133207368918281,
+            "recall": 0.634978229317852,
+            "f1": 0.5007153075822603,
+            "false_positive_rate": 0.01349149449260249,
+            "true_positives": 875,
+            "false_positives": 1242,
+            "positives": 1378,
+            "rows": 93436
+          }
+        },
+        "event_recall": 0.7831775700934579,
+        "events": 1070
+      },
+      "feature_spikes": {
+        "protocol": "feature-space spikes injected into held-out VM rows",
+        "limitation": "This is not real incident-detection accuracy.",
+        "injected_fraction": 0.05,
+        "rows": 94921,
+        "precision": 0.7802964254577158,
+        "recall": 0.9428992836072482,
+        "f1": 0.8539261520847248,
+        "false_positive_rate": 0.013972830607152759,
+        "true_positives": 4475,
+        "false_positives": 1260,
+        "seed": 65583
+      }
+    }
+  },
+  "fresh_confirmation": {
+    "vm_ids": [
+      "57",
+      "61",
+      "101",
+      "123",
+      "125",
+      "155",
+      "163",
+      "329",
+      "434",
+      "461",
+      "469",
+      "479",
+      "517",
+      "620",
+      "649",
+      "652",
+      "654",
+      "692",
+      "765",
+      "775",
+      "808",
+      "858",
+      "861",
+      "916",
+      "953",
+      "955",
+      "1139",
+      "1215",
+      "1221",
+      "1245"
+    ],
+    "previous": {
+      "raw_bursts": {
+        "protocol": "Three-observation CPU +/-30pp and memory +/-20pp bursts in additional audit VM raw telemetry; bounded 0..100; history recomputed causally.",
+        "limitation": "Injected labels, not real incident accuracy.",
+        "seed": 99181,
+        "precision": 0.7972902553413236,
+        "recall": 0.4072398190045249,
+        "f1": 0.5391120507399577,
+        "false_positive_rate": 0.003145569517894975,
+        "true_positives": 1530,
+        "false_positives": 389,
+        "positives": 3757,
+        "rows": 127423,
+        "per_resource": {
+          "cpu": {
+            "precision": 0.7959076600209863,
+            "recall": 0.8069148936170213,
+            "f1": 0.8013734812466984,
+            "false_positive_rate": 0.003145569517894975,
+            "true_positives": 1517,
+            "false_positives": 389,
+            "positives": 1880,
+            "rows": 125546
+          },
+          "memory": {
+            "precision": 0.0671462829736211,
+            "recall": 0.014752370916754479,
+            "f1": 0.024190064794816415,
+            "false_positive_rate": 0.003145569517894975,
+            "true_positives": 28,
+            "false_positives": 389,
+            "positives": 1898,
+            "rows": 125564
+          }
+        },
+        "event_recall": 0.44340974212034384,
+        "events": 1396
+      },
+      "feature_spikes": {
+        "protocol": "feature-space spikes injected into held-out VM rows",
+        "limitation": "This is not real incident-detection accuracy.",
+        "injected_fraction": 0.05,
+        "rows": 127423,
+        "precision": 0.9355353438646881,
+        "recall": 0.9202636948673678,
+        "f1": 0.9278366830194651,
+        "false_positive_rate": 0.0033374087169150447,
+        "true_positives": 5863,
+        "false_positives": 404,
+        "seed": 99183
+      }
+    },
+    "selected": {
+      "raw_bursts": {
+        "protocol": "Three-observation CPU +/-30pp and memory +/-20pp bursts in additional audit VM raw telemetry; bounded 0..100; history recomputed causally.",
+        "limitation": "Injected labels, not real incident accuracy.",
+        "seed": 99181,
+        "precision": 0.6977745872218234,
+        "recall": 0.7761511844556828,
+        "f1": 0.7348790322580645,
+        "false_positive_rate": 0.010212993061957207,
+        "true_positives": 2916,
+        "false_positives": 1263,
+        "positives": 3757,
+        "rows": 127423,
+        "per_resource": {
+          "cpu": {
+            "precision": 0.5596234309623431,
+            "recall": 0.8537234042553191,
+            "f1": 0.6760741364785172,
+            "false_positive_rate": 0.010212993061957207,
+            "true_positives": 1605,
+            "false_positives": 1263,
+            "positives": 1880,
+            "rows": 125546
+          },
+          "memory": {
+            "precision": 0.5132947976878612,
+            "recall": 0.7017913593256059,
+            "f1": 0.5929223236145115,
+            "false_positive_rate": 0.010212993061957207,
+            "true_positives": 1332,
+            "false_positives": 1263,
+            "positives": 1898,
+            "rows": 125564
+          }
+        },
+        "event_recall": 0.8123209169054442,
+        "events": 1396
+      },
+      "feature_spikes": {
+        "protocol": "feature-space spikes injected into held-out VM rows",
+        "limitation": "This is not real incident-detection accuracy.",
+        "injected_fraction": 0.05,
+        "rows": 127423,
+        "precision": 0.8254704117807472,
+        "recall": 0.9502432899073928,
+        "f1": 0.8834731849689894,
+        "false_positive_rate": 0.010573968212008063,
+        "true_positives": 6054,
+        "false_positives": 1280,
+        "seed": 99183
+      }
+    },
+    "additional_protocols": {
+      "cpu15_memory10_duration1": {
+        "previous": {
+          "precision": 0.013856812933025405,
+          "recall": 0.004777070063694267,
+          "f1": 0.007104795737122558,
+          "false_positive_rate": 0.0033844032116163497,
+          "true_positives": 6,
+          "false_positives": 427,
+          "positives": 1256,
+          "rows": 127423
+        },
+        "selected": {
+          "precision": 0.32793522267206476,
+          "recall": 0.5159235668789809,
+          "f1": 0.400990099009901,
+          "false_positive_rate": 0.010525731768211973,
+          "true_positives": 648,
+          "false_positives": 1328,
+          "positives": 1256,
+          "rows": 127423
+        }
+      },
+      "cpu25_memory15_duration2": {
+        "previous": {
+          "precision": 0.02619047619047619,
+          "recall": 0.004378980891719745,
+          "f1": 0.007503410641200546,
+          "false_positive_rate": 0.003274331323902619,
+          "true_positives": 11,
+          "false_positives": 409,
+          "positives": 2512,
+          "rows": 127423
+        },
+        "selected": {
+          "precision": 0.6015960712093309,
+          "recall": 0.7802547770700637,
+          "f1": 0.6793760831889082,
+          "false_positive_rate": 0.01039139867585721,
+          "true_positives": 1960,
+          "false_positives": 1298,
+          "positives": 2512,
+          "rows": 127423
+        }
+      },
+      "cpu45_memory30_duration6": {
+        "previous": {
+          "precision": 0.8553459119496856,
+          "recall": 0.3076513639387891,
+          "f1": 0.4525347426110785,
+          "false_positive_rate": 0.0032608333055342427,
+          "true_positives": 2312,
+          "false_positives": 391,
+          "positives": 7515,
+          "rows": 127423
+        },
+        "selected": {
+          "precision": 0.7833393567040116,
+          "recall": 0.5768463073852296,
+          "f1": 0.664418729404552,
+          "false_positive_rate": 0.009999332821830069,
+          "true_positives": 4335,
+          "false_positives": 1199,
+          "positives": 7515,
+          "rows": 127423
+        }
+      }
+    }
+  },
+  "model_version": "cloudpilot-20261117T192436443259Z"
+}

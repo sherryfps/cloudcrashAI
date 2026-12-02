@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-17 Asia/Calcutta",
+  "reads": {
+    "/api/health": 200,
+    "/api/datasets/info": 200,
+    "/api/datasets/schema": 200,
+    "/api/datasets/validation": 200,
+    "/api/ml/models": 200,
+    "/api/ml/performance": 200,
+    "/api/ml/feature-importance": 200,
+    "/api/ml/plots": 200
+  },
+  "model_version": "cloudpilot-20261116T185532652015Z",
+  "cpu_and_memory_inference": "passed",
+  "bounded_sse": "passed",
+  "experiment_csv": "passed",
+  "generated_plots": 2,
+  "openapi_operations": 46
+}

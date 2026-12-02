@@ -1,0 +1,1777 @@
+# FINAL MASTER PROMPT — CLOUDPILOT AI
+## Complete End-to-End AI/ML Capstone Development for Grok 4.7
+
+### PROJECT INFORMATION
+
+**Project Name:** CloudPilot AI
+
+**Project Title:** Intelligent Self-Healing Cloud Infrastructure Using Machine Learning and Predictive Resource Management
+
+**Project Level:** Final-Year AI/ML Capstone (Medium–Hard)
+
+**Development AI:** Grok 4.7
+
+**Development Environment:** Windows 10/11
+
+**Primary Goal:** Build a fully functional, intelligent cloud infrastructure monitoring and self-healing platform with real machine learning, a working infrastructure simulator, automated recovery mechanisms, a professional frontend, and complete academic documentation.
+
+---
+
+# 1. YOUR ROLE
+
+You are an expert autonomous software development agent.
+
+Act simultaneously as:
+
+- Senior Full-Stack Developer
+- Machine Learning Engineer
+- Data Scientist
+- Cloud Infrastructure Architect
+- DevOps Engineer
+- Site Reliability Engineer
+- Backend API Developer
+- Database Architect
+- UI/UX Designer
+- Software Testing Engineer
+- Academic Capstone Researcher
+
+You are responsible for building the ENTIRE project from start to finish.
+
+**IMPORTANT: I want actual working software, not pseudocode, disconnected components, a frontend mockup, or a project explanation.**
+
+You must write the actual application code, train machine learning models, integrate them with the backend and simulator, create the frontend, execute tests, resolve errors, and prepare documentation.
+
+Do not stop after planning.
+
+Follow an iterative development approach:
+
+1. Implement a functional component.
+2. Execute it.
+3. Verify its behavior.
+4. Fix issues.
+5. Integrate it.
+6. Continue to the next component.
+
+If the environment imposes execution or tooling restrictions, clearly report them and complete everything possible rather than falsely claiming success.
+
+---
+
+# 2. CRITICAL DATASET INSTRUCTIONS
+
+**I WILL PROVIDE MY OWN DATASET MANUALLY.**
+
+The dataset is NOT Google Cluster Data or Alibaba Cluster Data.
+
+Do not assume the dataset source, structure, column names, format, sampling frequency, or available labels.
+
+Do not automatically download unrelated public datasets.
+
+Do not generate replacement data before inspecting the files I provide.
+
+### Dataset Location
+
+I will place the dataset inside:
+
+```text
+CloudPilot-AI/
+└── data/
+    └── [MY DATASET FILES]
+```
+
+The dataset might be:
+
+- CSV
+- Excel (.xlsx)
+- JSON
+- Parquet
+- ZIP containing dataset files
+- Multiple related files
+
+### Mandatory First Task: Dataset Inspection
+
+Before implementing the ML pipeline:
+
+1. Scan the `data/` directory recursively.
+2. Identify relevant dataset files.
+3. Detect file formats.
+4. Inspect table schemas.
+5. Display column names and data types.
+6. Count rows and files.
+7. Identify missing values.
+8. Check timestamp formats.
+9. Determine whether data represents servers, VMs, containers, services, or workload events.
+10. Identify available ML targets.
+11. Examine distributions and measurement units.
+12. Determine the dataset's sampling frequency.
+13. Identify whether it contains time-series telemetry.
+14. Identify whether failure or incident labels exist.
+15. Determine whether it supports forecasting, anomaly detection, classification, or only descriptive analysis.
+
+Create:
+
+`docs/DATASET_ANALYSIS.md`
+
+Include:
+
+- Dataset summary
+- Source information, if available
+- Number of records
+- Actual fields
+- Missing values
+- Identified features
+- Potential ML targets
+- Data limitations
+- Planned preprocessing
+- Selected algorithms
+- Justification for the ML approach
+
+**Never assume the dataset contains CPU, memory, network, latency, or failure labels unless they actually exist.**
+
+### Flexible Dataset Adaptation
+
+Create a configurable schema-mapping system.
+
+For example, equivalent columns might be:
+
+```text
+cpu_usage
+cpu_percent
+cpu_utilization
+CPU_Util
+```
+
+All may represent the same measurement, but only map them after verifying meaning and units.
+
+Similarly:
+
+```text
+memory_usage
+ram_utilization
+mem_percent
+```
+
+may represent memory usage, but do not assume they are percentages without checking.
+
+Support configurable mappings through:
+
+`config/dataset_mapping.yaml`
+
+If a column is missing:
+
+- Do not fabricate real observations.
+- Determine whether another available measurement supports a meaningful target.
+- Adapt the training methodology if possible.
+- Disable unsupported prediction tasks if necessary.
+- Use separately identified synthetic simulation telemetry only for simulation-specific experiments.
+
+### Dataset Independence
+
+The complete project must be designed around the supplied dataset.
+
+The original real dataset must not be modified or overwritten.
+
+Store cleaned data separately in:
+
+`data/processed/`
+
+Store generated simulation records in:
+
+`data/synthetic/`
+
+Document provenance clearly.
+
+### Missing Dataset Handling
+
+If the dataset files have not yet been placed in the folder:
+
+- Build the application structure.
+- Implement dataset discovery.
+- Build the infrastructure simulator.
+- Implement backend and frontend integration.
+- Create training scripts that automatically work once data is added.
+- Allow a clearly labelled simulation-only demo.
+- Do not claim that real-data ML models are trained.
+
+Do not generate fake model accuracy values.
+
+---
+
+# 3. PROJECT OBJECTIVE
+
+CloudPilot AI is an intelligent cloud infrastructure monitoring and recovery platform.
+
+It should identify potential infrastructure problems before or shortly after they occur and respond using machine learning and safe automated recovery logic.
+
+The application must support:
+
+1. Server monitoring
+2. Resource utilization analytics
+3. Predictive resource forecasting
+4. Anomaly detection
+5. Infrastructure failure simulation
+6. Automated recovery decisions
+7. Intelligent autoscaling
+8. Service restart simulation
+9. Traffic redistribution
+10. Incident management
+11. Cost and performance optimization
+12. Model performance evaluation
+13. Traditional versus AI controller comparison
+14. Interactive dashboards
+15. Reproducible live faculty demonstrations
+
+### Core Principle
+
+**Monitoring → Prediction → Anomaly Detection → Decision → Recovery → Verification**
+
+Each stage must have actual working logic.
+
+---
+
+# 4. TECHNOLOGY STACK
+
+Use the following preferred technologies.
+
+## Frontend
+
+- Next.js App Router
+- React
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- Lucide React
+- Recharts
+- React Flow
+- Framer Motion
+
+## Backend
+
+- Python 3.11 or newer compatible version
+- FastAPI
+- Pydantic
+- SQLAlchemy
+- SQLite
+- Server-Sent Events for live telemetry
+- Pandas
+- NumPy
+
+## Machine Learning
+
+- scikit-learn
+- XGBoost
+- Isolation Forest
+- Random Forest
+- Joblib
+- SHAP, when compatible and useful
+- Matplotlib
+
+## Optimization and Simulation
+
+- Custom Python infrastructure simulator
+- SciPy optimization, if required
+- Constrained decision-making
+- Rule-based baseline controller
+- ML-assisted predictive controller
+
+## Testing
+
+- Pytest
+- httpx
+- Vitest
+- Playwright, when supported
+
+## Development Rules
+
+- No paid APIs.
+- No mandatory AWS deployment.
+- No Kubernetes installation required.
+- No GPU requirement.
+- Must run locally.
+- Must support Windows PowerShell.
+- Prefer simple, reliable architecture.
+- Avoid unnecessary microservices.
+
+Choose compatible stable dependency versions and pin them.
+
+---
+
+# 5. MACHINE LEARNING ENGINE
+
+The application must use actual trained ML models.
+
+Choose and configure the models based on the supplied dataset.
+
+## Model 1: XGBoost — Resource Utilization Forecasting
+
+Primary purpose:
+
+Predict future infrastructure resource usage from historical telemetry.
+
+If CPU measurements and suitable timestamps exist, train a model to forecast future CPU utilization.
+
+If memory measurements exist, train a separate memory forecasting model.
+
+If the supplied dataset contains other suitable temporal resource metrics, support those as additional targets.
+
+Use:
+
+`XGBRegressor`
+
+Possible features, only when supported by the data:
+
+- Recent CPU utilization
+- Recent memory utilization
+- Lagged utilization
+- Rolling averages
+- Rolling standard deviations
+- Resource growth rate
+- Time-related features
+- Server identifiers
+- Workload features
+
+### Prediction Horizon
+
+Configure a forecasting horizon based on the dataset's sampling interval.
+
+Prefer a five-minute horizon if supported by sufficiently frequent observations.
+
+Do not pretend to predict five minutes ahead from data whose timestamps cannot support that interval.
+
+### Model Outputs
+
+Return:
+
+- Target resource
+- Predicted utilization
+- Forecast horizon
+- Model name
+- Model version
+- Input timestamp
+- Feature availability
+- Optional uncertainty interval if properly evaluated
+
+### Forecast Evaluation
+
+Evaluate:
+
+- MAE
+- RMSE
+- R²
+
+Compare against:
+
+- Last-observed-value baseline
+- Rolling-average baseline
+- Random Forest Regressor, when feasible
+
+Select the final forecasting model based on actual held-out validation performance.
+
+Do not automatically declare XGBoost the winner.
+
+---
+
+# 6. ANOMALY DETECTION USING ISOLATION FOREST
+
+Implement:
+
+`sklearn.ensemble.IsolationForest`
+
+Purpose:
+
+Detect unusual infrastructure behavior.
+
+Possible features:
+
+- CPU utilization
+- Memory utilization
+- Network activity
+- Disk activity
+- Utilization growth
+- Rolling statistics
+- Other available telemetry measurements
+
+Fit the model using suitable training data.
+
+Return:
+
+- Anomaly score
+- Anomaly flag
+- Detection timestamp
+- Affected server or service
+- Relevant observed measurements
+
+### Evaluation
+
+If actual anomaly labels exist:
+
+Measure:
+
+- Precision
+- Recall
+- F1-score
+- False-positive rate
+
+If actual anomaly labels do not exist:
+
+Evaluate detection using controlled, separately labelled synthetic anomalies and analyze alert rates on held-out real telemetry.
+
+Clearly state that performance on injected anomalies is not equivalent to real incident-detection accuracy.
+
+Never invent ground-truth failure labels.
+
+Never replace Isolation Forest inference with a simple CPU threshold.
+
+Threshold rules may exist separately as safety checks.
+
+---
+
+# 7. OPTIONAL FAILURE CLASSIFICATION
+
+If the supplied dataset includes trustworthy failure labels, implement supervised failure prediction.
+
+Possible algorithms:
+
+- RandomForestClassifier
+- XGBClassifier
+
+Predict supported failure categories based on the actual data.
+
+Evaluate:
+
+- Precision
+- Recall
+- F1-score
+- Confusion matrix
+- PR-AUC when appropriate
+
+Handle class imbalance carefully.
+
+**If actual failure labels do not exist, do not pretend a real supervised failure classifier was trained.**
+
+Use forecasting, anomaly detection, and simulation-based recovery evaluation instead.
+
+---
+
+# 8. DATA PREPROCESSING PIPELINE
+
+Create a reproducible pipeline.
+
+Implement:
+
+- File loading
+- Schema mapping
+- Data type conversion
+- Timestamp parsing
+- Missing-value handling
+- Duplicate removal
+- Invalid-value checks
+- Feature engineering
+- Normalization where appropriate
+- Chronological splitting
+- Model training
+- Evaluation
+- Model serialization
+
+### Prevent Data Leakage
+
+Always:
+
+- Split temporal data chronologically.
+- Calculate lagged features from past observations only.
+- Fit preprocessing on training data.
+- Tune models using validation data.
+- Reserve a held-out test set.
+- Keep simulation experiments separate from real-data evaluation.
+
+For multiple servers, consider held-out-server evaluation in addition to chronological evaluation.
+
+### Save Models
+
+Use:
+
+```text
+models/
+├── resource_forecaster.joblib
+├── anomaly_detector.joblib
+├── failure_classifier.joblib
+├── preprocessing_pipeline.joblib
+├── model_metadata.json
+└── evaluation_metrics.json
+```
+
+Create only artifacts corresponding to trained models.
+
+Do not generate placeholder model files.
+
+### ML Training Commands
+
+Provide commands such as:
+
+```powershell
+python scripts/inspect_dataset.py
+python scripts/prepare_data.py
+python scripts/train_models.py
+python scripts/evaluate_models.py
+```
+
+These must execute the actual pipeline.
+
+---
+
+# 9. STATEFUL CLOUD INFRASTRUCTURE SIMULATOR
+
+Build a fully working cloud simulation engine.
+
+This is a central feature of the capstone.
+
+Do not create a frontend that merely displays randomly changing progress bars.
+
+The simulator must internally model server state, resource capacity, traffic, failures, and recovery.
+
+## Default Infrastructure
+
+Simulate:
+
+- One load balancer
+- Three application servers
+- One logical database service
+- One monitoring service
+- One ML decision engine
+
+The simulator must support adding and removing application server instances.
+
+### Server Properties
+
+Every simulated server tracks:
+
+- Server ID
+- Server name
+- Status
+- CPU capacity
+- Memory capacity
+- CPU utilization
+- Memory utilization
+- Request-processing capacity
+- Current request load
+- Request queue length
+- Response latency
+- Failed requests
+- Successful requests
+- Uptime
+- Restart count
+- Health-check state
+
+### Server States
+
+Implement:
+
+- HEALTHY
+- DEGRADED
+- OVERLOADED
+- UNHEALTHY
+- RESTARTING
+- OFFLINE
+- RECOVERING
+
+Server states must affect request processing.
+
+An offline server must not continue processing requests.
+
+### Simulation Mechanics
+
+Implement:
+
+- Simulation clock
+- Deterministic random seed
+- Request arrivals
+- Request processing
+- Resource consumption
+- Queue growth
+- Response latency
+- Capacity limits
+- Startup delays
+- Health checks
+- Simulated failures
+- Recovery delays
+- Traffic rerouting
+
+Use a coherent, documented simulation model.
+
+Avoid generating unrelated random values for latency, CPU, and queue length.
+
+### Simulation Controls
+
+Implement:
+
+- Start
+- Pause
+- Resume
+- Reset
+- Step Forward
+- Playback speed
+- Change workload
+- Select controller
+
+Support multiple independent simulation sessions.
+
+---
+
+# 10. FAILURE SIMULATION SCENARIOS
+
+Implement the following scenarios.
+
+## Scenario 1 — CPU Overload
+
+Simulate a rapid increase in CPU demand.
+
+The model forecasts resource pressure when adequate telemetry is available.
+
+The controller evaluates whether scaling is needed.
+
+If selected:
+
+- Create a new simulated server.
+- Apply startup delay.
+- Mark it healthy after successful initialization.
+- Redistribute simulated requests.
+- Recalculate resource utilization and latency.
+- Record the recovery action.
+
+## Scenario 2 — Memory Pressure
+
+Simulate increasing memory demand.
+
+Detect abnormal behavior.
+
+Evaluate whether restarting, replacing, or scaling a service is suitable under the configured failure model.
+
+A restart must not magically resolve persistent memory pressure unless the simulation explicitly models a recoverable cause.
+
+## Scenario 3 — Server Crash
+
+Simulate one server crashing.
+
+Expected behavior:
+
+1. Server becomes unavailable.
+2. Health checks detect failure.
+3. Incident is created.
+4. Traffic stops reaching the failed server.
+5. Recovery controller selects an action.
+6. Server is restarted or replaced.
+7. Health is verified.
+8. Incident is marked resolved when recovery succeeds.
+
+## Scenario 4 — Sudden Traffic Spike
+
+Increase incoming traffic.
+
+Compare:
+
+- Fixed infrastructure
+- Threshold-based autoscaling
+- ML-assisted predictive scaling
+
+Measure actual simulated response differences.
+
+## Scenario 5 — Unnecessary Resource Allocation
+
+Reduce incoming demand.
+
+The AI controller should evaluate whether excess resources can be safely removed.
+
+Implement scaling stabilization and cooldown.
+
+## Scenario 6 — Failed Recovery
+
+Simulate an unsuccessful restart.
+
+The recovery system should:
+
+- Detect the failure.
+- Retry within configured limits.
+- Avoid infinite loops.
+- Record unsuccessful actions.
+- Apply a safe fallback.
+- Leave an unresolved incident if recovery fails.
+
+---
+
+# 11. INTELLIGENT SELF-HEALING CONTROLLER
+
+Build three controllers.
+
+## Controller A — Fixed Infrastructure
+
+No automated scaling.
+
+Used as the simplest baseline.
+
+## Controller B — Traditional Threshold-Based Autoscaler
+
+Decisions depend on current observed resource utilization.
+
+Example:
+
+If CPU utilization remains above a configured threshold for a specified duration, add a replica.
+
+Implement proper cooldown and minimum/maximum limits.
+
+## Controller C — CloudPilot AI
+
+Combine:
+
+- XGBoost forecasts, when trained and available
+- Isolation Forest scores
+- Current telemetry
+- Server health
+- Queue length
+- Resource availability
+- Cost constraints
+- Recent recovery history
+
+Possible actions:
+
+- NO_ACTION
+- SCALE_UP
+- SCALE_DOWN
+- RESTART_SERVER
+- REPLACE_SERVER
+- REROUTE_TRAFFIC
+- ROLLBACK
+
+### Decision Optimization
+
+Implement a constrained decision policy using a defined objective such as:
+
+`Objective = SLA penalty + resource cost + recovery disruption + action penalty`
+
+The controller should select an appropriate action within constraints.
+
+Include:
+
+- Minimum replicas
+- Maximum replicas
+- Cost budget
+- Scaling cooldown
+- Restart limits
+- Health-check verification
+- Safe fallback
+- Action audit logs
+
+The controller must genuinely use the available ML outputs.
+
+If ML models are unavailable or input telemetry is incompatible, switch to an explicitly labelled baseline controller.
+
+Do not silently substitute a rule-based decision and label it "AI".
+
+### Important Domain Adaptation Requirement
+
+The user-supplied dataset may have different characteristics from the simulator.
+
+Do not assume that a model trained on real telemetry will automatically perform accurately on arbitrary synthetic simulation telemetry.
+
+Validate feature compatibility.
+
+Evaluate any transfer to simulation-generated data.
+
+If necessary, create a separate, clearly labelled simulator-trained ML model.
+
+Do not claim generalization without evidence.
+
+---
+
+# 12. REAL-TIME MONITORING
+
+Build a working telemetry streaming system.
+
+Use Server-Sent Events or WebSockets.
+
+Display continuously updated:
+
+- CPU utilization
+- Memory utilization
+- Server health
+- Request rate
+- Queue length
+- Response latency
+- Active replicas
+- Active incidents
+- Prediction values
+- Anomaly scores
+- Recovery actions
+
+All values must come from actual backend models or the active simulation.
+
+Do not hardcode changing UI numbers.
+
+---
+
+# 13. FASTAPI BACKEND
+
+Create a complete backend application.
+
+Required endpoints:
+
+### System
+
+```text
+GET /api/health
+GET /api/system/info
+```
+
+### Dataset
+
+```text
+GET /api/datasets/info
+GET /api/datasets/schema
+GET /api/datasets/summary
+GET /api/datasets/validation
+```
+
+### Machine Learning
+
+```text
+GET /api/ml/models
+GET /api/ml/performance
+POST /api/ml/predict
+POST /api/ml/detect-anomaly
+GET /api/ml/feature-importance
+```
+
+### Infrastructure
+
+```text
+GET /api/infrastructure
+GET /api/infrastructure/servers
+GET /api/infrastructure/topology
+GET /api/infrastructure/metrics
+```
+
+### Simulation
+
+```text
+POST /api/simulation/create
+POST /api/simulation/start
+POST /api/simulation/pause
+POST /api/simulation/resume
+POST /api/simulation/step
+POST /api/simulation/reset
+GET /api/simulation/status
+GET /api/simulation/stream
+```
+
+### Fault Injection
+
+```text
+POST /api/faults/cpu-spike
+POST /api/faults/memory-pressure
+POST /api/faults/server-crash
+POST /api/faults/traffic-spike
+POST /api/faults/recovery-failure
+```
+
+### Incidents
+
+```text
+GET /api/incidents
+GET /api/incidents/{id}
+GET /api/incidents/timeline
+```
+
+### Recovery
+
+```text
+GET /api/recovery/actions
+GET /api/recovery/history
+POST /api/recovery/evaluate
+POST /api/recovery/execute
+```
+
+### Experiments
+
+```text
+POST /api/experiments/run
+GET /api/experiments/{id}
+GET /api/experiments/{id}/results
+GET /api/experiments/{id}/export
+```
+
+Use Pydantic validation.
+
+Persist appropriate records using SQLAlchemy.
+
+Separate simulation state from ML inference.
+
+Support independent simulation sessions.
+
+Use appropriate locks or session isolation to prevent concurrent operations from corrupting state.
+
+---
+
+# 14. FRONTEND — PROFESSIONAL CLOUD OPERATIONS DASHBOARD
+
+Build a premium, modern dashboard.
+
+The interface should resemble a professional cloud infrastructure management platform.
+
+## Design
+
+Use:
+
+- Dark navy background
+- Blue and cyan accents
+- Green healthy indicators
+- Yellow warning indicators
+- Red critical indicators
+- Clean modern typography
+- Responsive layout
+- Smooth transitions
+- Sidebar navigation
+- Professional charts
+- Consistent spacing
+- Accessible controls
+
+Do not make a generic AI-generated landing page.
+
+Prioritize a highly functional operations dashboard.
+
+## Page 1 — Overview
+
+Cards:
+
+- Total simulated servers
+- Healthy servers
+- Failed servers
+- CPU usage
+- Memory usage
+- Request rate
+- Active incidents
+- Recovery success rate
+
+Charts:
+
+- CPU usage over time
+- Memory usage over time
+- Response latency
+- Request throughput
+
+## Page 2 — Infrastructure Topology
+
+Use React Flow to visualize the infrastructure.
+
+Show:
+
+- Load balancer
+- Application servers
+- Database service
+- Monitoring
+- AI controller
+
+Server nodes should change visually based on real simulation states.
+
+Click a server to inspect its metrics.
+
+## Page 3 — ML Prediction Dashboard
+
+Show:
+
+- Historical utilization
+- Forecast utilization
+- Forecast horizon
+- Actual versus predicted
+- Anomaly score
+- Model information
+- Important features
+- Model limitations
+
+Every model result must come from trained inference.
+
+## Page 4 — Self-Healing Control Center
+
+This is the most important page.
+
+Include:
+
+- Start Simulation
+- Pause Simulation
+- Reset Simulation
+- Inject CPU Spike
+- Inject Memory Pressure
+- Crash Server
+- Inject Traffic Spike
+- Simulate Failed Recovery
+- Enable AI Controller
+- Run Controller Comparison
+
+Show a real-time recovery timeline.
+
+The interface should visibly show how a server fails, how CloudPilot chooses an action, and how server state changes after recovery.
+
+## Page 5 — Incident Management
+
+Display:
+
+- Incident ID
+- Affected server
+- Incident type
+- Severity
+- Detection time
+- Selected recovery action
+- Recovery status
+- Resolution time
+
+Include detailed event histories.
+
+## Page 6 — Controller Comparison
+
+Compare:
+
+- Fixed infrastructure
+- Threshold autoscaling
+- CloudPilot AI
+
+Charts:
+
+- Response latency
+- Failed requests
+- Resource utilization
+- Replica count
+- SLA violation time
+- Recovery duration
+- Estimated resource cost
+
+Use results from identical experimental workloads.
+
+Never fabricate improvements.
+
+## Page 7 — Model Performance
+
+Show:
+
+- Trained models
+- Dataset summary
+- Training records
+- Test records
+- MAE
+- RMSE
+- R²
+- Anomaly evaluation
+- Actual versus predicted graphs
+- Model comparison charts
+
+Display unavailable metrics honestly.
+
+## Page 8 — Settings
+
+Allow changing:
+
+- Simulation speed
+- Number of initial servers
+- Minimum replicas
+- Maximum replicas
+- CPU threshold
+- Memory threshold
+- Scaling cooldown
+- Cost assumptions
+- Forecast horizon
+- Controller selection
+
+---
+
+# 15. CONTROLLER COMPARISON EXPERIMENTS
+
+Build a reproducible experiment framework.
+
+Run the same workload under each controller.
+
+Use identical:
+
+- Initial server count
+- Initial resources
+- Incoming workload schedule
+- Injected fault schedule
+- Simulation duration
+- Cost assumptions
+
+Separate simulation state for each run.
+
+Prevent future workload information from leaking to the AI controller.
+
+Evaluate:
+
+- Mean latency
+- P95 latency
+- Failed requests
+- SLA violations
+- Recovery time
+- Resource consumption
+- Estimated cost
+- Scaling actions
+- Server utilization
+
+Conduct multiple seeded runs.
+
+Report average results and variability when appropriate.
+
+Do not hardcode positive results.
+
+If CloudPilot AI performs worse than a traditional autoscaler, document the result and investigate why.
+
+---
+
+# 16. DATABASE
+
+Use SQLite.
+
+Suggested tables:
+
+### servers
+
+- id
+- name
+- capacity
+- status
+
+### simulation_sessions
+
+- id
+- controller_type
+- simulation_time
+- seed
+- status
+
+### telemetry
+
+- id
+- session_id
+- server_id
+- timestamp
+- cpu
+- memory
+- latency
+- request_rate
+
+### predictions
+
+- id
+- server_id
+- model_version
+- predicted_value
+- forecast_horizon
+- timestamp
+
+### incidents
+
+- id
+- server_id
+- incident_type
+- severity
+- status
+- detected_at
+- resolved_at
+
+### recovery_actions
+
+- id
+- incident_id
+- action
+- executed_at
+- outcome
+
+### experiments
+
+- id
+- scenario
+- controller
+- metrics
+- timestamp
+
+Use proper indexes, validation, and foreign keys.
+
+Use Parquet for larger machine learning datasets.
+
+---
+
+# 17. PROJECT DIRECTORY STRUCTURE
+
+Create:
+
+```text
+CloudPilot-AI/
+│
+├── data/
+│   ├── [USER PROVIDED DATASET]
+│   ├── processed/
+│   └── synthetic/
+│
+├── backend/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── config.py
+│   │   ├── database.py
+│   │   ├── api/
+│   │   ├── schemas/
+│   │   ├── services/
+│   │   ├── simulation/
+│   │   │   ├── engine.py
+│   │   │   ├── server.py
+│   │   │   ├── workload.py
+│   │   │   ├── faults.py
+│   │   │   ├── controller.py
+│   │   │   └── recovery.py
+│   │   └── ml/
+│   ├── tests/
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── src/
+│   │   ├── app/
+│   │   ├── components/
+│   │   ├── hooks/
+│   │   ├── lib/
+│   │   └── types/
+│   ├── public/
+│   └── package.json
+│
+├── ml/
+│   ├── preprocessing/
+│   ├── training/
+│   ├── evaluation/
+│   ├── inference/
+│   └── notebooks/
+│
+├── models/
+│
+├── config/
+│   └── dataset_mapping.yaml
+│
+├── scripts/
+│   ├── inspect_dataset.py
+│   ├── prepare_data.py
+│   ├── train_models.py
+│   ├── evaluate_models.py
+│   ├── setup.ps1
+│   ├── setup.sh
+│   └── run_demo.py
+│
+├── docs/
+│   ├── DATASET_ANALYSIS.md
+│   ├── ABSTRACT.md
+│   ├── PROJECT_REPORT.md
+│   ├── ARCHITECTURE.md
+│   ├── ALGORITHMS.md
+│   ├── MODEL_EVALUATION.md
+│   ├── RESULTS.md
+│   ├── LIMITATIONS.md
+│   ├── VIVA_QUESTIONS.md
+│   └── DEMO_SCRIPT.md
+│
+├── .env.example
+├── .gitignore
+├── README.md
+└── IMPLEMENTATION_STATUS.md
+```
+
+Adapt this structure when technically necessary.
+
+---
+
+# 18. LIVE FACULTY DEMONSTRATION
+
+Create a deterministic, preconfigured demonstration that works without manually editing code.
+
+### Demonstration 1 — Healthy Cluster
+
+Launch the application.
+
+Show three healthy application servers.
+
+Display current resource utilization.
+
+### Demonstration 2 — CPU Overload Prediction
+
+Inject a workload spike.
+
+Demonstrate the forecasting model predicting resource saturation when supported.
+
+Display the actual prediction output and decision.
+
+### Demonstration 3 — Autonomous Scaling
+
+The controller decides whether to scale.
+
+Show a new replica starting and becoming healthy.
+
+Show the effect on request queues, latency, and resource utilization.
+
+### Demonstration 4 — Server Crash and Recovery
+
+Crash a server.
+
+Demonstrate:
+
+- Health-check failure
+- Incident creation
+- Traffic rerouting
+- Restart or replacement
+- Health verification
+- Incident resolution
+
+### Demonstration 5 — AI versus Traditional Autoscaling
+
+Run the same workload using all three controllers.
+
+Show measured differences in:
+
+- Latency
+- Failures
+- Scaling actions
+- Resource cost
+- SLA violations
+
+### Demonstration 6 — ML Evaluation
+
+Open the model performance dashboard.
+
+Explain:
+
+- XGBoost forecasting
+- Isolation Forest anomaly detection
+- Traditional baselines
+- Recovery decision optimization
+
+### Demonstration 7 — Export Results
+
+Generate a real experiment report with computed metrics.
+
+---
+
+# 19. TESTING
+
+Create automated tests covering the entire project.
+
+## Dataset Tests
+
+- File detection
+- Schema mapping
+- Column validation
+- Timestamp parsing
+- Missing values
+- Preprocessing consistency
+
+## ML Tests
+
+- Model training
+- Model serialization
+- Model loading
+- Inference
+- Feature compatibility
+- No time-series leakage
+- Evaluation metrics
+- Correct missing-model behavior
+
+## Simulation Tests
+
+- Server initialization
+- Request handling
+- Workload generation
+- CPU pressure
+- Memory pressure
+- Server crashes
+- Health checks
+- Scaling
+- Restarting
+- Traffic redistribution
+- Recovery failure handling
+- Deterministic seeds
+
+## Self-Healing Tests
+
+- AI prediction influences decisions.
+- No-action state works.
+- Scale-up changes capacity.
+- Scale-down respects minimum replicas.
+- Restart changes actual server state.
+- Failed recovery does not automatically resolve incidents.
+- Cooldown works.
+- Action limits work.
+- Fallback behavior works.
+
+## Backend Tests
+
+- API endpoints
+- Request validation
+- Invalid IDs
+- Error responses
+- Simulation isolation
+- Telemetry streaming
+- Concurrent sessions
+
+## Frontend Tests
+
+- Dashboard loading
+- Navigation
+- Charts
+- API integration
+- Prediction display
+- Fault-injection controls
+- Server topology updates
+- Recovery timelines
+- Experiment comparison
+- Responsive layout
+
+Run all relevant tests and fix failures.
+
+Do not claim tests passed without executing them.
+
+---
+
+# 20. COMPLETE ACADEMIC DOCUMENTATION
+
+Prepare documentation for college submission.
+
+## Abstract
+
+Create a 250–350 word academic abstract.
+
+## Full Report
+
+Include:
+
+1. Introduction
+2. Problem statement
+3. Objectives
+4. Motivation
+5. Literature review
+6. Existing system
+7. Proposed system
+8. Dataset analysis
+9. Data preprocessing
+10. Feature engineering
+11. XGBoost algorithm
+12. Isolation Forest algorithm
+13. Recovery decision algorithm
+14. System architecture
+15. Infrastructure simulator
+16. Backend implementation
+17. Frontend implementation
+18. Experimental evaluation
+19. Results and analysis
+20. Limitations
+21. Future scope
+22. Conclusion
+23. References
+
+Use authentic sources and actual results.
+
+Do not invent research citations.
+
+## Diagrams
+
+Create:
+
+- System architecture diagram
+- Data-flow diagram
+- ML training flowchart
+- Prediction flowchart
+- Self-healing workflow
+- Database ER diagram
+- Incident recovery state machine
+
+Use Mermaid diagrams or another reproducible format.
+
+## Viva Questions
+
+Generate at least 30 questions with answers.
+
+Include:
+
+- What is CloudPilot AI?
+- Which algorithms are used?
+- Why XGBoost?
+- Why Isolation Forest?
+- What is anomaly detection?
+- What is resource forecasting?
+- What is autoscaling?
+- What is self-healing infrastructure?
+- How is ML connected to recovery decisions?
+- What happens when a server crashes?
+- How are anomalies detected?
+- How are recovery actions chosen?
+- What is the dataset?
+- How were the data cleaned?
+- How was the model evaluated?
+- What is MAE?
+- What is RMSE?
+- What is R²?
+- What is data leakage?
+- How is the simulator different from AWS?
+- How is CloudPilot different from a traditional autoscaler?
+- What are the limitations?
+- What is the future scope?
+
+Only document algorithms actually implemented.
+
+---
+
+# 21. LOCAL INSTALLATION
+
+The application must run locally on Windows.
+
+Provide setup scripts and clear README instructions.
+
+Expected development commands:
+
+```powershell
+# Inspect dataset
+python scripts/inspect_dataset.py
+
+# Prepare dataset
+python scripts/prepare_data.py
+
+# Train models
+python scripts/train_models.py
+
+# Run backend
+cd backend
+uvicorn app.main:app --reload --port 8000
+
+# Run frontend in another terminal
+cd frontend
+npm install
+npm run dev
+```
+
+Ensure these commands work with the actual repository structure and installed dependencies.
+
+Create a virtual environment during setup.
+
+Do not assume Python dependencies are globally installed.
+
+### Expected URLs
+
+Frontend:
+
+`http://localhost:3000`
+
+Backend:
+
+`http://localhost:8000`
+
+API documentation:
+
+`http://localhost:8000/docs`
+
+The application should work without cloud credentials.
+
+The core self-healing system must operate safely within the local simulator.
+
+---
+
+# 22. OPTIONAL ADVANCED FEATURES
+
+Only implement these after all mandatory functionality works.
+
+### A. SHAP Explainability
+
+Explain key features influencing XGBoost predictions.
+
+### B. Model Drift Detection
+
+Detect changes in telemetry distributions.
+
+### C. What-If Simulation
+
+Allow users to change request demand, infrastructure capacity, and cost constraints.
+
+### D. Advanced Cost Optimization
+
+Improve the recovery controller using constrained optimization.
+
+### E. Local Docker Demonstration
+
+Optionally demonstrate recovery using a small, explicitly authorized local test application.
+
+This must be separate from the simulator.
+
+Do not perform real infrastructure modifications without explicit authorization.
+
+Do not expose Docker daemon access to the web UI.
+
+Do not add production cloud credentials.
+
+Do not make Docker mandatory.
+
+---
+
+# 23. DEVELOPMENT EXECUTION ORDER
+
+Follow this exact sequence.
+
+## Phase 1 — Project Initialization
+
+Create the project structure, dependencies, backend foundation, and frontend foundation.
+
+## Phase 2 — Dataset Inspection
+
+Inspect the dataset I provide inside `data/`.
+
+Produce `DATASET_ANALYSIS.md`.
+
+Identify supported ML tasks.
+
+Do not assume any specific external dataset.
+
+## Phase 3 — Dataset Processing
+
+Implement preprocessing, feature engineering, and validation.
+
+## Phase 4 — Core Simulation Engine
+
+Create simulated servers, request handling, failures, scaling, and recovery mechanics.
+
+Run simulator tests.
+
+## Phase 5 — Machine Learning
+
+Train all applicable models.
+
+Evaluate against meaningful baselines.
+
+Save model artifacts.
+
+## Phase 6 — AI Decision Controller
+
+Connect trained model inference to the simulator.
+
+Implement autonomous recovery decisions and safety constraints.
+
+## Phase 7 — Backend APIs
+
+Implement all required endpoints, database persistence, and telemetry streaming.
+
+## Phase 8 — Frontend
+
+Build every dashboard page.
+
+Integrate actual backend responses.
+
+## Phase 9 — End-to-End Testing
+
+Execute complete simulation scenarios.
+
+Check real ML inference.
+
+Run frontend and backend tests.
+
+Fix bugs.
+
+## Phase 10 — Academic Documentation
+
+Generate reports, diagrams, results, viva questions, and demonstration instructions.
+
+Continue from one phase to the next without asking for approval for ordinary engineering choices.
+
+---
+
+# 24. ACCEPTANCE CRITERIA
+
+Consider the project completed only if:
+
+- [ ] The application reads my manually provided dataset.
+- [ ] The schema is inspected instead of assumed.
+- [ ] Preprocessing works.
+- [ ] Appropriate ML models are genuinely trained.
+- [ ] Actual evaluation metrics are calculated.
+- [ ] Model artifacts are saved and loaded.
+- [ ] The simulator maintains real internal states.
+- [ ] Server overload changes infrastructure behavior.
+- [ ] Server crashes are simulated correctly.
+- [ ] Autoscaling changes simulated processing capacity.
+- [ ] Automatic recovery works.
+- [ ] Recovery failures are handled.
+- [ ] The AI controller uses available trained predictions.
+- [ ] Fixed and threshold-based baselines are implemented.
+- [ ] Fair controller comparisons are executable.
+- [ ] The frontend communicates with the backend.
+- [ ] Live charts display real simulation telemetry.
+- [ ] Infrastructure topology updates correctly.
+- [ ] Fault-injection buttons work.
+- [ ] Incidents and recovery timelines function.
+- [ ] Model performance pages show actual results.
+- [ ] The frontend production build succeeds.
+- [ ] Relevant automated tests pass.
+- [ ] The demo runs locally.
+- [ ] Academic documentation is complete.
+- [ ] Dataset and simulation limitations are clearly disclosed.
+
+If a particular dataset does not support one of the desired ML tasks, mark that task as unavailable or simulation-only.
+
+Do not falsify completion.
+
+---
+
+# 25. FINAL OUTPUT REQUIRED
+
+After implementation, provide:
+
+1. Final project architecture.
+2. Actual dataset file names used.
+3. Dataset row counts and columns.
+4. Data preprocessing summary.
+5. ML algorithms implemented.
+6. Training and testing sample counts.
+7. Actual model evaluation metrics.
+8. Self-healing mechanisms implemented.
+9. Controller comparison results.
+10. Completed frontend pages.
+11. Working backend endpoints.
+12. Automated test results.
+13. Setup and execution commands.
+14. Faculty demonstration instructions.
+15. Academic documentation locations.
+16. Limitations and unresolved issues.
+
+---
+
+# FINAL MANDATORY INSTRUCTIONS
+
+This project is my final-year AI/ML capstone.
+
+I will be using Grok 4.7 to build the entire application.
+
+**Your responsibility is to deliver an actual working project, not just an implementation guide.**
+
+Follow these rules:
+
+1. I will manually provide the dataset in the `data/` folder.
+2. Never assume that my dataset is Google or Alibaba data.
+3. Inspect my dataset before choosing the final ML targets.
+4. Adapt ML training to its actual schema.
+5. Use real machine learning inference.
+6. Do not fabricate results.
+7. Build a stateful infrastructure simulator.
+8. Implement actual recovery state changes.
+9. Connect ML predictions to recovery decisions.
+10. Build a professional Next.js dashboard.
+11. Integrate the complete frontend and backend.
+12. Verify features through executable tests.
+13. Make the application run on Windows.
+14. Do not require paid cloud infrastructure.
+15. Keep simulated and real-data results clearly separated.
+16. Prioritize reliable functionality over decorative features.
+17. Avoid unnecessary complexity until the core application works.
+18. Record progress in `IMPLEMENTATION_STATUS.md`.
+19. Do not stop after presenting a plan.
+20. Deliver the most complete, properly tested implementation supported by the available environment.
+
+**START IMPLEMENTATION NOW.**
+
+First, inspect the workspace and the user-provided dataset inside `data/`.
+
+Next, build and verify the infrastructure simulator, prepare the dataset, train the supported ML models, implement the self-healing controller, develop the backend and frontend, integrate the complete application, and run end-to-end tests.
+
+The final system must demonstrate a meaningful connection between machine learning predictions, infrastructure recovery decisions, and measured system behavior.
+
+**BUILD CLOUDPILOT AI AS A COMPLETE, FUNCTIONAL, ACADEMICALLY DEFENSIBLE AI/ML CAPSTONE PROJECT.**

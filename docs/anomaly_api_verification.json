@@ -1,0 +1,10 @@
+{
+  "model_version": "cloudpilot-20261117T192436443259Z",
+  "artifact_load_errors": {},
+  "performance_report_versions_match": true,
+  "primary_nab_series": 39,
+  "fresh_vm_confirmation_count": 30,
+  "anomaly_detector": "CausalResourceDetector",
+  "anomaly_score_sign_verified": true,
+  "real_incident_accuracy": "unverified"
+}

@@ -1,0 +1,81 @@
+{
+  "rows": 341235,
+  "train_vms": [
+    "1",
+    "34",
+    "68",
+    "102",
+    "136",
+    "169",
+    "203",
+    "237",
+    "271",
+    "304",
+    "338",
+    "372",
+    "406",
+    "439",
+    "473",
+    "507",
+    "541",
+    "574",
+    "608",
+    "642",
+    "676",
+    "709",
+    "743",
+    "777",
+    "811",
+    "844",
+    "878",
+    "912",
+    "946",
+    "979"
+  ],
+  "holdout_vms": [
+    "1013",
+    "1047",
+    "1081",
+    "1114",
+    "1148",
+    "1182",
+    "1216",
+    "1250"
+  ],
+  "source": "data/2013-8",
+  "mapping": {
+    "name": "vm_telemetry_2013_8",
+    "path": "data/2013-8",
+    "format": "csv",
+    "delimiter": ";",
+    "file_pattern": "*.csv",
+    "layout": "one_file_per_vm",
+    "timestamp": {
+      "column": "Timestamp [ms]",
+      "interpreted_unit": "unix_seconds",
+      "sample_interval_seconds": 300
+    },
+    "columns": {
+      "timestamp": "Timestamp [ms]",
+      "cpu_cores": "CPU cores",
+      "cpu_capacity_mhz": "CPU capacity provisioned [MHZ]",
+      "cpu_usage_mhz": "CPU usage [MHZ]",
+      "cpu_usage_pct": "CPU usage [%]",
+      "memory_capacity_kb": "Memory capacity provisioned [KB]",
+      "memory_usage_kb": "Memory usage [KB]",
+      "disk_read_kb_s": "Disk read throughput [KB/s]",
+      "disk_write_kb_s": "Disk write throughput [KB/s]",
+      "net_rx_kb_s": "Network received throughput [KB/s]",
+      "net_tx_kb_s": "Network transmitted throughput [KB/s]"
+    },
+    "derived": {
+      "memory_usage_pct": "100 * memory_usage_kb / memory_capacity_kb when capacity > 0"
+    },
+    "targets": {
+      "forecast_cpu": "cpu_usage_pct",
+      "forecast_memory": "memory_usage_pct",
+      "failure_classification": "unavailable"
+    }
+  },
+  "modified_source": false
+}

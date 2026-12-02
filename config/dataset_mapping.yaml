@@ -1,0 +1,79 @@
+version: 1
+# Column mapping was filled after inspecting data/2013-8 and data/NAB-master.
+# Do not point this file at a different corpus without re-running scripts/inspect_dataset.py.
+
+primary_dataset:
+  name: vm_telemetry_2013_8
+  path: data/2013-8
+  # Supported: csv, json/jsonl, parquet, xlsx, or auto for mixed tables.
+  # Discovery recurses into folders and ZIP members without extracting files.
+  # Use file_pattern: "*" with auto; use entity_column for multi-entity tables.
+  format: csv
+  delimiter: ";"
+  file_pattern: "*.csv"
+  layout: one_file_per_vm
+  timestamp:
+    column: "Timestamp [ms]"
+    # Header text says milliseconds. Measured values are about 1.376e9 and
+    # consecutive rows are 300 apart, which is Unix seconds at a 5-minute step.
+    # The loader interprets the column as Unix seconds and records that choice.
+    interpreted_unit: unix_seconds
+    sample_interval_seconds: 300
+  # Mapping values may also be objects, e.g.
+  # cpu_usage_pct: {column: cpu_fraction, unit: fraction}
+  # memory_usage_kb: {column: memory_bytes, unit: bytes}
+  # Explicit scale/offset and units bytes, mb, fraction are supported.
+  # Timestamp units: unix_seconds, unix_milliseconds, unix_microseconds,
+  # unix_nanoseconds, iso8601/datetime. Missing resources stay unavailable.
+  columns:
+    timestamp: "Timestamp [ms]"
+    cpu_cores: "CPU cores"
+    cpu_capacity_mhz: "CPU capacity provisioned [MHZ]"
+    cpu_usage_mhz: "CPU usage [MHZ]"
+    cpu_usage_pct: "CPU usage [%]"
+    memory_capacity_kb: "Memory capacity provisioned [KB]"
+    memory_usage_kb: "Memory usage [KB]"
+    disk_read_kb_s: "Disk read throughput [KB/s]"
+    disk_write_kb_s: "Disk write throughput [KB/s]"
+    net_rx_kb_s: "Network received throughput [KB/s]"
+    net_tx_kb_s: "Network transmitted throughput [KB/s]"
+  derived:
+    memory_usage_pct: "100 * memory_usage_kb / memory_capacity_kb when capacity > 0"
+  targets:
+    forecast_cpu: cpu_usage_pct
+    forecast_memory: memory_usage_pct
+    failure_classification: unavailable
+
+anomaly_benchmark:
+  name: numenta_nab_v1_1
+  path: data/NAB-master/data
+  labels: data/NAB-master/labels/combined_windows.json
+  timestamp_column: timestamp
+  value_column: value
+  use_for: separate_anomaly_benchmark_and_development_calibration
+  note: >
+    Separate corpus from the VM traces. Detector outputs under
+    data/NAB-master/results are not used as training data.
+
+incident_validation:
+  # Optional real adjudications; copy the header-only template and supply labels.
+  annotations: config/incident_annotations.csv
+
+training:
+  horizon_steps: 1
+  max_train_vms: 120
+  holdout_vms: 8
+  # Additional unused VMs are evaluated only after selection; never used to fit.
+  audit_vms: 12
+  sample_strategy: evenly_spaced
+  random_seed: 42
+  train_fraction: 0.70
+  val_fraction: 0.15
+  synthetic_anomaly_fraction: 0.05
+
+  # Corpus-specific frozen evaluation cohorts. Clear ID lists for a new corpus.
+  # The 20 confirmation VMs never enter fitting or selection.
+  fixed_holdout_vm_ids: ['1013', '1047', '1081', '1114', '1148', '1182', '1216', '1250']
+  fixed_audit_vm_ids: ['1022', '1135', '115', '1249', '2', '228', '342', '455', '568', '682', '795', '908']
+  confirmation_vm_ids: ['1037', '1191', '212', '242', '290', '315', '370', '577', '583', '791', '83', '832', '841', '871', '892', '895', '896', '902', '976', '988']
+  fixed_train_vm_ids: ['1', '12', '22', '32', '43', '53', '63', '74', '84', '94', '105', '116', '126', '137', '147', '157', '168', '178', '188', '199', '209', '219', '231', '241', '251', '262', '272', '282', '293', '303', '313', '324', '334', '345', '356', '366', '376', '387', '397', '407', '418', '428', '438', '449', '460', '470', '481', '491', '501', '512', '522', '532', '543', '553', '563', '575', '585', '595', '606', '616', '626', '636', '647', '657', '667', '678', '689', '699', '710', '720', '730', '741', '751', '761', '772', '782', '792', '804', '814', '824', '835', '845', '855', '866', '876', '886', '897', '907', '918', '929', '939', '949', '960', '970', '980', '991', '1001', '1011', '1024', '1034', '1044', '1056', '1066', '1076', '1088', '1098', '1108', '1120', '1130', '1141', '1153', '1163', '1173', '1185', '1195', '1205', '1217', '1227', '1237', '1248']

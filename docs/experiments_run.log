@@ -1,0 +1,337 @@
+running traffic_spike
+{
+  "traffic_spike": {
+    "fixed": {
+      "mean_latency_ms": 70.2995,
+      "p95_latency_ms": 125.0,
+      "failed_requests": 836.3333,
+      "sla_violation_ticks": 35.3333,
+      "mean_recovery_ticks": 46.2778,
+      "estimated_cost": 960.0,
+      "scaling_actions": 0,
+      "mean_cpu": 81.6736,
+      "final_replicas": 3,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "threshold": {
+      "mean_latency_ms": 25.4422,
+      "p95_latency_ms": 28.094,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": 6.3657,
+      "estimated_cost": 1650.6667,
+      "scaling_actions": 3.3333,
+      "mean_cpu": 55.3923,
+      "final_replicas": 6.3333,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "ai": {
+      "mean_latency_ms": 25.0022,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": 4.1111,
+      "estimated_cost": 1434.6667,
+      "scaling_actions": 7.3333,
+      "mean_cpu": 59.8037,
+      "final_replicas": 3,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    }
+  }
+}
+running cpu_overload
+{
+  "cpu_overload": {
+    "fixed": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": 9.3333,
+      "estimated_cost": 600.0,
+      "scaling_actions": 0,
+      "mean_cpu": 51.9277,
+      "final_replicas": 3,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "threshold": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": 3.3333,
+      "estimated_cost": 798.6667,
+      "scaling_actions": 1.3333,
+      "mean_cpu": 40.8678,
+      "final_replicas": 4.3333,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "ai": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": 3.0556,
+      "estimated_cost": 636.0,
+      "scaling_actions": 3.3333,
+      "mean_cpu": 50.1125,
+      "final_replicas": 3,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    }
+  }
+}
+running memory_pressure
+{
+  "memory_pressure": {
+    "fixed": {
+      "mean_latency_ms": 32.7637,
+      "p95_latency_ms": 38.2137,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": null,
+      "estimated_cost": 480.0,
+      "scaling_actions": 0,
+      "mean_cpu": 50.7294,
+      "final_replicas": 3,
+      "unresolved_incidents": 1,
+      "open_incidents": 1,
+      "exhausted_incidents": 0,
+      "active_incidents": 1,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "threshold": {
+      "mean_latency_ms": 25.4552,
+      "p95_latency_ms": 28.1877,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": 5.3333,
+      "estimated_cost": 480.0,
+      "scaling_actions": 0,
+      "mean_cpu": 46.8278,
+      "final_replicas": 3,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "ai": {
+      "mean_latency_ms": 25.4552,
+      "p95_latency_ms": 28.1877,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": 5.3333,
+      "estimated_cost": 480.0,
+      "scaling_actions": 0,
+      "mean_cpu": 46.8278,
+      "final_replicas": 3,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    }
+  }
+}
+running server_crash
+{
+  "server_crash": {
+    "fixed": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": null,
+      "estimated_cost": 432.0,
+      "scaling_actions": 0,
+      "mean_cpu": 62.2801,
+      "final_replicas": 3,
+      "unresolved_incidents": 1,
+      "open_incidents": 1,
+      "exhausted_incidents": 0,
+      "active_incidents": 1,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "threshold": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": 5.0,
+      "estimated_cost": 432.0,
+      "scaling_actions": 0,
+      "mean_cpu": 47.2029,
+      "final_replicas": 3,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "ai": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": 5.0,
+      "estimated_cost": 432.0,
+      "scaling_actions": 0,
+      "mean_cpu": 47.2029,
+      "final_replicas": 3,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    }
+  }
+}
+running low_demand
+{
+  "low_demand": {
+    "fixed": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": null,
+      "estimated_cost": 800.0,
+      "scaling_actions": 0,
+      "mean_cpu": 10.4917,
+      "final_replicas": 5,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "threshold": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": null,
+      "estimated_cost": 493.3333,
+      "scaling_actions": 3,
+      "mean_cpu": 16.6135,
+      "final_replicas": 2,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "ai": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": null,
+      "estimated_cost": 416.0,
+      "scaling_actions": 3,
+      "mean_cpu": 18.7507,
+      "final_replicas": 2,
+      "unresolved_incidents": 0,
+      "open_incidents": 0,
+      "exhausted_incidents": 0,
+      "active_incidents": 0,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    }
+  }
+}
+running failed_recovery
+{
+  "failed_recovery": {
+    "fixed": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": null,
+      "estimated_cost": 288.0,
+      "scaling_actions": 0,
+      "mean_cpu": 61.2789,
+      "final_replicas": 3,
+      "unresolved_incidents": 1,
+      "open_incidents": 1,
+      "exhausted_incidents": 0,
+      "active_incidents": 1,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "threshold": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": null,
+      "estimated_cost": 288.0,
+      "scaling_actions": 0,
+      "mean_cpu": 46.2848,
+      "final_replicas": 3,
+      "unresolved_incidents": 2,
+      "open_incidents": 0,
+      "exhausted_incidents": 2,
+      "active_incidents": 2,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    },
+    "ai": {
+      "mean_latency_ms": 25.0,
+      "p95_latency_ms": 25.0,
+      "failed_requests": 0,
+      "sla_violation_ticks": 0,
+      "mean_recovery_ticks": null,
+      "estimated_cost": 320.0,
+      "scaling_actions": 4,
+      "mean_cpu": 44.3664,
+      "final_replicas": 3,
+      "unresolved_incidents": 2,
+      "open_incidents": 0,
+      "exhausted_incidents": 2,
+      "active_incidents": 2,
+      "queued_requests": 0,
+      "request_conservation_error": 0
+    }
+  }
+}
+Wrote C:\Users\hrish\Desktop\cloud\data\synthetic\controller_comparison.json

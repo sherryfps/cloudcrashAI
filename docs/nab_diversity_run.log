@@ -1,0 +1,35 @@
+C:\Users\hrish\Desktop\cloud\.venv\Lib\site-packages\joblib\externals\loky\backend\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:
+[WinError 2] The system cannot find the file specified
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "C:\Users\hrish\Desktop\cloud\.venv\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\hrish\Desktop\cloud\.python\tools\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hrish\Desktop\cloud\.python\tools\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\hrish\Desktop\cloud\.python\tools\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+NAB fixed-config LOSO 1/47; elapsed 35.4s; last fit 2.8s
+NAB fixed-config LOSO 5/47; elapsed 45.0s; last fit 2.4s
+NAB fixed-config LOSO 10/47; elapsed 57.0s; last fit 2.5s
+NAB fixed-config LOSO 15/47; elapsed 68.8s; last fit 2.3s
+NAB fixed-config LOSO 20/47; elapsed 80.7s; last fit 2.3s
+NAB fixed-config LOSO 25/47; elapsed 92.8s; last fit 2.3s
+NAB fixed-config LOSO 30/47; elapsed 104.8s; last fit 2.4s
+NAB fixed-config LOSO 35/47; elapsed 118.0s; last fit 2.8s
+NAB fixed-config LOSO 40/47; elapsed 131.2s; last fit 2.6s
+NAB fixed-config LOSO 45/47; elapsed 143.6s; last fit 2.5s
+NAB fixed-config LOSO 47/47; elapsed 148.3s; last fit 2.3s
+Frozen final NAB classifier on 47 real fitting prefixes; opening reserved artificial corpus now.
+pooled47 {"macro_precision": 0.29572682790995297, "macro_recall": 0.16407192601196596, "macro_f1": 0.16717990114069023, "micro": {"precision": 0.3504031054045984, "recall": 0.18241877817503496, "f1": 0.23993048456348395, "false_positive_rate": 0.03764850435670465, "true_positives": 2347, "false_positives": 4351, "positives": 12866, "rows": 128435}, "events": {"windows": 50, "detected_windows": 22, "window_recall": 0.44}}
+pooled47 previous {"macro_precision": 0.366130725803816, "macro_recall": 0.0896147445441707, "macro_f1": 0.10834249549569239, "micro": {"precision": 0.28220255653883974, "recall": 0.08922742110990206, "f1": 0.13558521318058345, "false_positive_rate": 0.025266291133435436, "true_positives": 1148, "false_positives": 2920, "positives": 12866, "rows": 128435}, "events": {"windows": 50, "detected_windows": 45, "window_recall": 0.9}}
+original16_cross_validation {"macro_precision": 0.20566447555418585, "macro_recall": 0.15970328271274145, "macro_f1": 0.12295003624735557, "micro": {"precision": 0.16179704681118443, "recall": 0.1528643514395963, "f1": 0.1572039072039072, "false_positive_rate": 0.08744100681699003, "true_positives": 515, "false_positives": 2668, "positives": 3369, "rows": 33881}, "events": {"windows": 14, "detected_windows": 7, "window_recall": 0.5}}
+original16_cross_validation previous {"macro_precision": 0.3539973483923142, "macro_recall": 0.10843700217988433, "macro_f1": 0.11391948098797962, "micro": {"precision": 0.2945380296069423, "recall": 0.17126743840902345, "f1": 0.21659159159159158, "false_positive_rate": 0.04529365495542737, "true_positives": 577, "false_positives": 1382, "positives": 3369, "rows": 33881}, "events": {"windows": 14, "detected_windows": 12, "window_recall": 0.8571428571428571}}
+prior23_cross_validation {"macro_precision": 0.3117237732779779, "macro_recall": 0.20136875623742906, "macro_f1": 0.21719697506625335, "micro": {"precision": 0.5009469696969697, "recall": 0.26318407960199003, "f1": 0.345075016307893, "false_positive_rate": 0.023420140431961604, "true_positives": 1587, "false_positives": 1581, "positives": 6030, "rows": 73536}, "events": {"windows": 25, "detected_windows": 12, "window_recall": 0.48}}
+prior23_cross_validation previous {"macro_precision": 0.4169781524367523, "macro_recall": 0.06772962610164417, "macro_f1": 0.10829148486935465, "micro": {"precision": 0.27564102564102566, "recall": 0.042786069651741296, "f1": 0.07407407407407407, "false_positive_rate": 0.01004355168429473, "true_positives": 258, "false_positives": 678, "positives": 6030, "rows": 73536}, "events": {"windows": 25, "detected_windows": 25, "window_recall": 1.0}}
+artificial_confirmation {"macro_precision": 0.2966145784280283, "macro_recall": 0.258560794044665, "macro_f1": 0.26954588532388507, "micro": {"precision": 0.146595385481148, "recall": 0.25856079404466503, "f1": 0.18710720057460944, "false_positive_rate": 0.19297575873258255, "true_positives": 521, "false_positives": 3033, "positives": 2015, "rows": 17732}, "events": {"windows": 5, "detected_windows": 5, "window_recall": 1.0}}
+artificial_confirmation previous {"macro_precision": 0.3930059523809524, "macro_recall": 0.042183622828784115, "macro_f1": 0.07494517366367427, "micro": {"precision": 0.397196261682243, "recall": 0.04218362282878412, "f1": 0.0762673844773441, "false_positive_rate": 0.008207673220080168, "true_positives": 85, "false_positives": 129, "positives": 2015, "rows": 17732}, "events": {"windows": 5, "detected_windows": 5, "window_recall": 1.0}}

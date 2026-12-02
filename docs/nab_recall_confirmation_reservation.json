@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-11-17T19:08:12.422855+00:00",
+  "seed": 42,
+  "series": [
+    "realAdExchange/exchange-2_cpc_results.csv",
+    "realAdExchange/exchange-2_cpm_results.csv",
+    "realAdExchange/exchange-3_cpc_results.csv",
+    "realAdExchange/exchange-3_cpm_results.csv",
+    "realAdExchange/exchange-4_cpc_results.csv",
+    "realAdExchange/exchange-4_cpm_results.csv",
+    "realTraffic/TravelTime_387.csv",
+    "realTraffic/TravelTime_451.csv",
+    "realTraffic/occupancy_6005.csv",
+    "realTraffic/occupancy_t4013.csv",
+    "realTraffic/speed_6005.csv",
+    "realTraffic/speed_7578.csv",
+    "realTraffic/speed_t4013.csv",
+    "realTweets/Twitter_volume_AAPL.csv",
+    "realTweets/Twitter_volume_AMZN.csv",
+    "realTweets/Twitter_volume_CRM.csv",
+    "realTweets/Twitter_volume_CVS.csv",
+    "realTweets/Twitter_volume_FB.csv",
+    "realTweets/Twitter_volume_GOOG.csv",
+    "realTweets/Twitter_volume_IBM.csv",
+    "realTweets/Twitter_volume_KO.csv",
+    "realTweets/Twitter_volume_PFE.csv",
+    "realTweets/Twitter_volume_UPS.csv"
+  ],
+  "protocol": "All supplied realTraffic, realAdExchange and realTweets series are reserved before current detector development. No confirmation scores may be inspected until configuration is frozen. First 60% per series is unlabeled model fitting history; last 40% is labeled confirmation. No confirmation label selects configuration. These datasets are separate from VM production telemetry."
+}
